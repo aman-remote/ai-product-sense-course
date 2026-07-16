@@ -1,0 +1,1608 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>APS Course — Transcripts After STOP Fix (Synthetic)</title>
+<style>
+:root{--bg:#ffffff;--surface:#f7f7f5;--ink:#1a1a1a;--ink2:#444;--muted:#666;--faint:#999;
+--line:#eee;--line2:#e2e2e2;--accent:#c2410c;
+--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif;
+--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+.wrap{max-width:820px;margin:0 auto;padding:56px 24px 96px}
+.kick{color:var(--accent);font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:12px}
+h1{font-family:var(--serif);font-weight:500;font-size:48px;line-height:1.1;margin:10px 0 8px}
+.sub{color:var(--muted);font-size:18px;margin:0 0 24px}
+.warn{background:var(--surface);border:1px solid var(--line2);border-left:3px solid var(--accent);border-radius:8px;
+padding:16px 18px;margin:20px 0 10px;font-size:15px;color:var(--ink2)}
+.warn b{color:var(--ink);font-weight:600}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.chip{background:var(--surface);border:1px solid var(--line2);border-radius:999px;padding:5px 13px;font-size:13px;color:var(--muted)}
+.chip b{color:var(--ink);font-weight:600}
+h2{font-family:var(--serif);font-weight:500;font-size:30px;color:var(--ink);margin:48px 0 4px;padding-bottom:10px;border-bottom:1px solid var(--line2)}
+.secdesc{color:var(--faint);font-size:15px;margin:0 0 16px}
+details.lesson{background:var(--surface);border:1px solid var(--line2);border-radius:8px;margin:10px 0;overflow:hidden}
+details.lesson summary{cursor:pointer;padding:16px 20px;font-family:var(--serif);font-size:21px;font-weight:500;list-style:none;display:flex;align-items:center;gap:12px;color:var(--ink)}
+details.lesson summary::-webkit-details-marker{display:none}
+details.lesson summary::after{content:"+";margin-left:auto;color:var(--faint);font-size:22px}
+details.lesson[open] summary::after{content:"–"}
+details.lesson[open] summary{border-bottom:1px solid var(--line)}
+.lnum{display:inline-flex;min-width:28px;height:28px;align-items:center;justify-content:center;background:var(--bg);border:1px solid var(--line2);border-radius:7px;font-size:13px;color:var(--accent);font-weight:600}
+.body{padding:10px 22px 20px}
+.body p{margin:10px 0}
+.turn{padding:10px 14px;border-radius:8px;margin:9px 0}
+.turn.ins{background:#f0efec;border:1px solid var(--line2)}
+.turn.stu{background:#fbf3ee;border:1px solid #f0ddd4}
+.who{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;margin-right:6px}
+.turn.ins .who{color:var(--ink2)} .turn.stu .who{color:var(--accent)}
+.bq{display:block;border-left:3px solid var(--line2);padding:2px 14px;color:var(--muted);margin:4px 0;font-style:italic}
+pre{background:#faf8f5;border:1px solid var(--line2);border-radius:8px;padding:13px 15px;overflow:auto;font:13.5px/1.55 var(--mono);color:#2a2a28;white-space:pre-wrap;word-break:break-word}
+code{background:#f0ece8;border:1px solid var(--line2);border-radius:5px;padding:1px 6px;font-size:13px;font-family:var(--mono);overflow-wrap:anywhere}
+hr{border:0;border-top:1px solid var(--line2);margin:14px 0}
+h4,h5,h6{font-family:var(--serif);font-weight:500;margin:18px 0 6px;font-size:18px;color:var(--ink)}
+.body ul{margin:8px 0;padding-left:20px} .body li{margin:5px 0}
+.foot{color:var(--faint);font-size:13px;margin-top:48px;border-top:1px solid var(--line2);padding-top:18px}
+</style></head><body><div class="wrap">
+<div class="kick">AI Product Sense · QA re-run</div>
+<h1>Lesson Transcripts — After Fix</h1>
+<p class="sub">Self-play walkthroughs of every lesson, end to end. Raw output.</p>
+<div class="warn"><b>Synthetic.</b> These are simulated sessions: an agent plays both the instructor (following each lesson's script) and a calibrated student persona. No real student produced these. They show how each lesson runs turn by turn and where it snags.</div>
+<div class="chips"><span class="chip"><b>20</b> lessons</span><span class="chip"><b>5</b> sections</span><span class="chip">audience: <b>tool-literate professional</b></span></div>
+<h2>Arc 1 — First Contact</h2><p class='secdesc'>Lessons 1-4.</p><details class='lesson'><summary><span class='lnum'>01</span> Lesson 1: Goals &amp; How to Build AI Product Sense → The LLM Application Layer</summary><div class='body'><h4>Self-Play Transcript — Lesson 1: Goals &amp; How to Build AI Product Sense → The LLM Application Layer</h4>
+<p><span class='bq'><b>Mode:</b> Full self-play. One agent plays both <b>Claude (instructor)</b> following the lesson script and <b>Student</b> reacting. Director&#x27;s notes are honored SILENTLY — Claude obeys them as pause cues and never says them (or the word &quot;stop&quot;) aloud.</span></p>
+<p>&gt;</p>
+<p><span class='bq'><b>Student persona for this run:</b> Maya, a PM on a customer-support SaaS. ChatGPT/Claude-literate, comfortable with prompts, here to sharpen product intuition. Real product on hand: a support inbox tool.</span></p>
+<hr>
+<div class='turn ins'><span class='who'>Claude</span> Watch this. I&#x27;m going to stand up a real AI product feature right now — no code, just a prompt — and I want you to notice that nothing magic is happening. I&#x27;ll build a <b>meeting summarizer that knows the user&#x27;s priorities</b>.
+<br>System prompt (the whole spec):
+<pre>
+You are a meeting summarizer for a PM whose top priorities are HIRING and Q3 REVENUE.
+Given a transcript, output exactly:
+1. Decisions made (max 3)
+2. Action items — owner + due date
+3. 🚩 Flags — anything touching hiring or Q3 revenue
+Be terse. No preamble.
+</pre>
+<br>Now I&#x27;ll act AS that feature on a fake transcript:
+<br><span class='bq'>*Transcript: &quot;...Sam: let&#x27;s push the pricing-page test to next sprint. Dana: I can&#x27;t, I&#x27;m interviewing the two backend candidates Thu/Fri. Sam: fine, I&#x27;ll own pricing. Also finance wants the Q3 forecast by the 30th...&quot;*</span>
+<br><b>Output:</b>
+<pre>
+DECISIONS
+- Pricing-page test slips to next sprint
+- Sam owns pricing page
+
+ACTION ITEMS
+- Sam — ship pricing-page test — next sprint
+- Dana — interview 2 backend candidates — Thu/Fri
+- Maya — deliver Q3 forecast to finance — Jun 30
+
+🚩 FLAGS
+- Hiring: Dana double-booked on interviews (capacity risk)
+- Q3 revenue: forecast due in 12 days, unowned until now
+</pre>
+<br>That&#x27;s a shipped AI feature. The system prompt IS the product spec. The conversation IS the interface. The system prompt is the easy 10%. The hard 90% — evals, data access, latency, failure modes — is exactly what the rest of this course is about.
+<br>*(🎬 Director&#x27;s note honored silently: Claude pauses here and waits for the student&#x27;s reaction — nothing spoken.)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> Huh. Okay — I&#x27;ll admit the flags part is what got me. It didn&#x27;t just summarize, it knew to surface the two things I said I cared about. And there&#x27;s genuinely no code there, it&#x27;s just… the prompt doing the work.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Right — and notice you instinctively reached for the *hard* part: &quot;how does it know what I care about, where&#x27;s the transcript come from.&quot; Hold that thought, that&#x27;s the 90% we&#x27;ll spend the course on. What you just watched lives in one layer — the <b>LLM application layer</b>. That&#x27;s your zone: one level down from your product, not two.
+<pre>
+   Your Product (UI/UX)        ← you live here
+        ▼
+   LLM APPLICATION LAYER       ← FOCUS: prompts, tools,
+   (prompts · tools · memory     memory, context, evals
+    · context · evals)
+        ▼
+   Model / Infra (GPUs, RLHF)  ← leave to engineers
+</pre>
+<br>The agent on your laptop and Notion AI use the *same* primitives in that middle layer. So using a coding agent daily IS building product intuition — you&#x27;re touching the raw ingredients.
+<br>*(🎬 Director&#x27;s note honored silently: Claude pauses and waits for the student&#x27;s response.)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> That middle layer is basically the stuff I keep handing to engineering and pretending is a black box. So you&#x27;re saying the prompt + tools + memory part is actually *my* job to have a feel for, not theirs.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Exactly that. The model layer below you can stay a black box — you don&#x27;t need transformers or attention. But the application layer is product surface, and it&#x27;s yours. Now you drive. Think of an AI feature you wish existed in a product you actually use — something small and real. Tell me the idea, then I&#x27;ll turn it into a working prototype and you poke at it.
+<br>*(🎬 Director&#x27;s note honored silently: Claude waits, then will react to what they observed.)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> Okay, real one from my actual product: in our support inbox, when an agent opens a ticket I want a one-line &quot;vibe check&quot; — is this customer about to churn, are they angry, is this their 4th time writing in. Just a banner at the top.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Great — small, real, and it has the same bones as the meeting summarizer. Here&#x27;s the spec:
+<pre>
+You are a ticket triage banner for a support inbox.
+Input: the ticket text + the customer&#x27;s last 3 interactions.
+Output ONE line, ≤14 words, format:
+  [😤 mood] · [⚠️ churn risk: low/med/high] · [repeat: Nx] · one nudge
+No paragraphs. Just the banner.
+</pre>
+<br>Live run on a sample ticket — *&quot;This is the THIRD time I&#x27;ve reported the export bug. If it&#x27;s not fixed by Friday we&#x27;re moving to [competitor].&quot;* (history: 2 prior tickets, same bug):
+<pre>
+😤 frustrated · ⚠️ churn risk: HIGH · repeat: 3x · escalate now, ack the bug by name
+</pre>
+<br>Poke at it — change the ticket, push on it, try to make it give you a bad banner.
+</div>
+<div class='turn stu'><span class='who'>Student</span> Let me try a calm one: &quot;Hey, quick q — where do I find my invoices?&quot; with no history.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Running it:
+<pre>
+🙂 neutral · ⚠️ churn risk: low · repeat: 1x · link billing FAQ, no escalation
+</pre>
+<br>See how the *exact same spec* shifts behavior with the input? That&#x27;s your first knob — and if you wanted, you could tweak the prompt itself (say, add a &quot;tone-match the reply suggestion&quot; rule) and watch the banner change. Which production AI product does this most resemble to you?
+</div>
+<div class='turn stu'><span class='who'>Student</span> Honestly it&#x27;s basically Intercom Fin or Zendesk&#x27;s AI triage. And the primitive carrying the weight is… the memory part? The &quot;last 3 interactions&quot; is what makes it not generic.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Nailed it — context/memory is doing the heavy lifting; the prompt is just the frame around it. That&#x27;s a real product-sense read.
+</div>
+<hr>
+<h5>🎉 What Just Happened</h5>
+<p>You just prototyped an AI product in chat — lazier than vibe coding, and it revealed the same constraints a coded version would hit (where does the ticket history come from? how fast must the banner render? what if the model misreads tone?). The system prompt was the spec, the conversation was the UI, and the model did the rest. Every time you use Cursor or Claude Code for your real work now, you&#x27;re touching the exact ingredients of production AI.</p>
+<p><b>What next?</b></p>
+<ul>
+<li><b>A)</b> Lesson 2 — get set up to build for real</li>
+<li><b>B)</b> Keep iterating on the triage-banner prototype we just built</li>
+<li><b>C)</b> Tell me about your product — I&#x27;ll map which primitives matter most to you</li>
+</ul>
+<p><b>Share prompt:</b> &quot;Bring back: what AI feature did you prototype in chat just now, and how long would that have taken with code?&quot;</p>
+<div class='turn stu'><span class='who'>Student</span> Going with A — let&#x27;s get the actual tools set up. (And for the share: I built a support-ticket triage banner in two messages. With code that&#x27;s a sprint and an eng dependency.)
+</div>
+<hr>
+<p>*Transcript complete. All three lesson beats run (watch-me → name-it → your-turn) plus the closing. Every 🎬 director&#x27;s note was treated as a silent pause instruction and never voiced.*</p></div></details><details class='lesson'><summary><span class='lnum'>02</span> Lesson 2: Setup Guide → Environment as Context</summary><div class='body'><h4>Self-Play Transcript — Lesson 2: Setup Guide → Environment as Context</h4>
+<p><span class='bq'><b>Mode:</b> Full self-play. One agent plays both <b>Claude (instructor)</b> following the lesson script and <b>Student</b> reacting. Director&#x27;s notes are honored SILENTLY — Claude obeys them as pause cues and never says them (or the word &quot;stop&quot;) aloud.</span></p>
+<p>&gt;</p>
+<p><span class='bq'><b>Student persona for this run:</b> Maya, support-SaaS PM, on a <b>macOS</b> laptop (detected from context → Claude shows only mac commands). ChatGPT/Claude-literate; assume competence, no hand-holding.</span></p>
+<hr>
+<div class='turn ins'><span class='who'>Claude</span> First tool: <b>Cursor</b> — VS Code with an AI agent built in. Files on the left, editor in the middle, chat/agent on the right, terminal at the bottom. Quick check before we go — what do you already have installed?
+<br>*(AskUserQuestion: &quot;What&#x27;s already on your machine?&quot; — options: Nothing yet / Cursor only / VS Code but not Cursor / Both Cursor + Claude Code)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> Nothing yet. Clean machine.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Perfect, clean start. Download Cursor from <b>cursor.com</b>, install, open it. Then go to <b>Settings → Models</b>, turn OFF &quot;Auto&quot; model selection, and pick the strongest reasoning model (look for the 🧠 — exact names move fast, just grab the top reasoning option). That model dropdown is the single most important knob in the tool — it&#x27;s your quality ceiling. We&#x27;ll prove why next lesson.
+<br>*(🎬 Director&#x27;s note honored silently: Claude stands ready to help if anything&#x27;s broken — org block → Cline/Copilot — and waits for confirmation. Nothing spoken.)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> Installed, it&#x27;s open. Turned Auto off and picked the top reasoning model — there were a couple of 🧠 ones, I took the highest. Done.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Good — that one choice just set your quality ceiling for everything after. Now you need a folder to work in. You have two options, both fine. The course works fully WITHOUT cloning anything:
+<ul>
+<li><b>Just open a folder (default):</b> File → Open Folder → pick or create an empty one (e.g. <code>course-os/</code>). Done.</li>
+<li><b>Optional — clone the starter repo for examples:</b> File → New Window → <b>Clone from URL</b>, paste below, Open. Or terminal: <code>git clone https://github.com/amanaiproduct/personal-os.git &amp;&amp; cd personal-os</code></li>
+</ul>
+<pre>
+https://github.com/amanaiproduct/personal-os.git
+</pre>
+<br>Opening Cursor *in this folder* just drew a boundary: the agent sees the files here and nothing outside (unless told). That&#x27;s identical to how production AI scopes its RAG — whether the folder is empty or full.
+<br>*(🎬 Director&#x27;s note honored silently: Claude waits for confirmation; if they cloned and Cursor offers to install git, the move is to say Yes. Nothing spoken.)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> I cloned the starter repo — figured the example files are worth poking at. Cursor popped up asking to install git and I said Yes. I can see Tasks/, Knowledge/, and a README on the left now.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the boundary in action — the agent now sees exactly those files and nothing else on your disk. Second tool: <b>Claude Code</b> — a terminal agent. Same model power as Cursor&#x27;s chat, pure text interface, like texting a senior engineer. Several later lessons use it (subagents, modes, skills), so let&#x27;s get it in now. You&#x27;re on macOS, so run:
+<pre>
+curl -fsSL https://claude.ai/install.sh | bash
+</pre>
+<br>Then run <code>claude</code> in your project folder and say hi to confirm it&#x27;s working.
+<br>*(🎬 Director&#x27;s note honored silently: Claude is ready to help if install fails — almost always Node.js missing → nodejs.org → LTS — and waits for confirmation. Nothing spoken.)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> Ran the curl line. It churned for a bit then <code>claude</code> launched, I logged in through the browser, typed &quot;hi&quot; and it answered. Working.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s both tools live. Here&#x27;s what you actually just did:
+</div>
+<hr>
+<h5>🎉 What Just Happened</h5>
+<p>You didn&#x27;t just &quot;do setup&quot; — you made four product decisions: which <b>MODEL</b> (quality ceiling), which <b>DIRECTORY</b> (context boundary), which <b>TOOLS</b> (what it can do), which <b>VIEWER</b> (how you see output). Most AI products make these same four. Harvey picks Claude + legal docs + tools + UI; Notion AI picks its model + workspace + actions + editor. Setup IS the first context-engineering decision.</p>
+<pre>
+MODEL → quality ceiling   DIRECTORY → context boundary
+TOOLS → what it can do     VIEWER → how you see output
+</pre>
+<p><b>What next?</b></p>
+<ul>
+<li><b>A)</b> Lesson 3 — your first hands-on with the agent (model choice in action)</li>
+<li><b>B)</b> Ask the agent to give you a tour of whatever&#x27;s in your folder</li>
+<li><b>C)</b> I&#x27;m stuck on setup — let&#x27;s troubleshoot together</li>
+</ul>
+<p><b>Share prompt:</b> &quot;What model did you pick, and why? Did &#x27;auto&#x27; tempt you?&quot;</p>
+<p><b>Stretch:</b> Open the same folder as a vault in Obsidian — same files, two views (agent + note viewer). If you cloned the starter repo, run <code>./setup.sh</code> to see what it scaffolds.</p>
+<div class='turn stu'><span class='who'>Student</span> Going to do B first — have it tour the cloned repo — then jump to Lesson 3. (Share: picked the top reasoning model; Auto tempted me for about half a second until you said it&#x27;s a billing proxy.)
+</div>
+<hr>
+<p>*Transcript complete. All three setup steps run (Cursor + model → folder/clone → Claude Code) plus the closing. macOS-only commands shown per the detect-the-OS instruction. Every 🎬 director&#x27;s note was treated as a silent pause/troubleshoot-readiness cue and never voiced.*</p></div></details><details class='lesson'><summary><span class='lnum'>03</span> Lesson 3: Get Comfortable with Cursor → Model Choice &amp; Abstraction</summary><div class='body'><h4>Self-Play Transcript — Lesson 3: Get Comfortable with Cursor → Model Choice &amp; Abstraction</h4>
+<p><span class='bq'><b>Mode:</b> Full self-play. One agent plays both <b>Claude (instructor)</b> following the lesson script and <b>Student</b> reacting. Director&#x27;s notes are honored SILENTLY — Claude obeys them as pause cues and never says them (or the word &quot;stop&quot;) aloud.</span></p>
+<p>&gt;</p>
+<p><span class='bq'><b>Student persona for this run:</b> Maya, support-SaaS PM, in Cursor with the starter repo open, strong model selected.</span></p>
+<hr>
+<div class='turn ins'><span class='who'>Claude</span> Watch this. I&#x27;m not going to just generate text like a chatbot — I&#x27;m going to create real files on disk. Watch the difference.
+<br><span class='bq'>&quot;Writing the first file…&quot; — creating <code>lyrics.txt</code>:</span>
+<pre>
+🎸 &quot;Ballad of the Backlog&quot; 🎸
+Oh I shipped you in my dreams, sweet feature of my heart,
+But the roadmap tore us cruelly apart...
+Every sprint I sang your name to the planning poker moon,
+Swearing next quarter, next quarter, I&#x27;d build you soon.
+</pre>
+<br><span class='bq'>&quot;Now reading it back…&quot; — reading <code>lyrics.txt</code> into context.</span>
+<br><span class='bq'>&quot;Now writing the parody…&quot; — creating <code>parody.txt</code>, a parody about a PM letting go of the edge cases they had to cut from scope:</span>
+<pre>
+🎸 &quot;Ballad of the Cut Scope&quot; 🎸
+Oh edge case, sweet edge case, the 0.3% who paginate by hand,
+I de-scoped you on a Tuesday, and finance thought it grand.
+Your null-state, your offline-mode, your right-to-left UI,
+I waved goodbye in the PRD with a single &quot;won&#x27;t-fix&quot; sigh.
+Goodbye to the Safari-on-a-fridge crowd, goodbye to IE 9,
+The MVP shipped Friday — and honestly, it&#x27;s fine.
+</pre>
+<br>Notice — those are actual files in your directory now, <code>lyrics.txt</code> and <code>parody.txt</code>, not chat text. That&#x27;s tool calling: the model reached out and changed your filesystem.
+<br>*(🎬 Director&#x27;s note honored silently: Claude pauses and waits for their reaction — to the demo and to the parody. Nothing spoken.)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> Ha — &quot;Safari on a fridge&quot; got me. And yeah, I see both files in the sidebar now, I can open them. So that&#x27;s the difference from ChatGPT: it didn&#x27;t just print the parody, it *wrote a file*.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Exactly that. What made it work is a <b>harness</b> sitting between your prompt and the model — and you get to choose which model it calls.
+<pre>
+Your prompt ─► [ Cursor harness ] ─► Model API
+                     │  picks model · formats prompt
+                     │  exposes tools · renders results
+   SWAP MODEL ─► same prompt, same tools, different brain
+</pre>
+<br>Same interface, swappable brain. That&#x27;s <b>model abstraction</b> — and &quot;Auto&quot; just picks for you, optimizing cost/speed over quality.
+<br>*(🎬 Director&#x27;s note honored silently: Claude waits for their response. Nothing spoken.)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> So the harness is the part that stays put — files, tools, the chat window — and the model is the interchangeable engine underneath. Auto is just Cursor choosing the cheap engine to save itself money.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the whole idea in two sentences. Now you drive and feel the difference yourself. In Cursor&#x27;s chat panel, click the model selector at the bottom, turn OFF Auto, pick a strong model, then run this in agent mode:
+<pre>
+Read lyrics.txt. Write a parody in parody-v2.txt — a PM letting go of cut scope —
+but make it funnier and more specific to product work.
+</pre>
+<br>Then swap to a *different* model (Claude→GPT, or GPT→Gemini) and run the exact same prompt into <code>parody-v3.txt</code>. Compare the two side by side.
+<br>*(🎬 Director&#x27;s note honored silently: Claude waits, then reacts to what they observed. Nothing spoken.)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> Did it. First model (Claude) gave me <code>parody-v2.txt</code> — it leaned into specific PM rituals, had a line about &quot;the Jira ticket I closed as Won&#x27;t Fix / now haunts the retro like a ghost.&quot; Then I swapped to GPT for <code>parody-v3.txt</code> — same prompt exactly — and it was punchier but more generic, more &quot;agile buzzword&quot; jokes, less of an actual narrative. Genuinely different voices.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the magic moment landing — same prompt, same files, same tools, *different brain*, measurably different output. You didn&#x27;t take my word that models differ; you made two files and read them yourself. Which one won for your taste?
+</div>
+<div class='turn stu'><span class='who'>Student</span> The Claude one for tone, but honestly the GPT one would be better if I wanted something short and shareable. Which is… a product call, not a vibe.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Right — and that &quot;depends what I&#x27;m optimizing for&quot; instinct is exactly model choice as a product decision. (If you want the side quest: flip the chat from Agent to <b>Ask</b> mode and ask &quot;What&#x27;s going on in this repo?&quot; — watch it read your files without writing any. And the real-work version: run this same swap on a prompt from your actual job and judge which model hits your tone/quality bar.)
+</div>
+<div class='turn stu'><span class='who'>Student</span> I&#x27;ll try the Ask-mode one — curious to see it read without touching anything.
+</div>
+<hr>
+<h5>🎉 What Just Happened</h5>
+<p>Same prompt, same context, different model, different output — that&#x27;s model choice as a product decision, and you just made it with your own eyes. Many AI products wrap the model in a harness so the brain can swap without breaking the interface: products like Harvey reportedly route easy tasks to cheap models and hard ones to Opus; many production apps swap the underlying model without changing their UI. You build around the harness, not the model.</p>
+<p><b>What next?</b></p>
+<ul>
+<li><b>A)</b> Lesson 4 — WhatsApp group chat = the agentic loop</li>
+<li><b>B)</b> Run more model comparisons on a real prompt from your work</li>
+<li><b>C)</b> Go deeper into Cursor&#x27;s agent mode — have it build or refactor something</li>
+</ul>
+<p><b>Share prompt:</b> &quot;Which model did you pick, and what did the parody sound like? Drop a line from yours in the cohort chat.&quot;</p>
+<div class='turn stu'><span class='who'>Student</span> A — take me to the loop. (Share: Claude for the parody; favorite line — &quot;the Jira ticket I closed as Won&#x27;t Fix now haunts the retro like a ghost.&quot;)
+</div>
+<hr>
+<p>*Transcript complete. All three lesson beats run (watch-me filesystem write → name-the-harness → student-driven model swap) plus the closing. Every 🎬 director&#x27;s note was treated as a silent pause cue and never voiced.*</p></div></details><details class='lesson'><summary><span class='lnum'>04</span> Lesson 4: Watch a Real Agent Loop → The Agentic Loop</summary><div class='body'><h4>Self-Play Transcript — Lesson 4: Watch a Real Agent Loop → The Agentic Loop</h4>
+<p><span class='bq'><b>Mode:</b> Full self-play. One agent plays both <b>Claude (instructor)</b> following the lesson script and <b>Student</b> reacting. Director&#x27;s notes are honored SILENTLY — Claude obeys them as pause cues and never says them (or the word &quot;stop&quot;) aloud.</span></p>
+<p>&gt;</p>
+<p><span class='bq'><b>Student persona for this run:</b> Maya, support-SaaS PM, project folder open, ready to watch the loop run.</span></p>
+<hr>
+<div class='turn ins'><span class='who'>Claude</span> Watch this. I&#x27;m going to plan a team offsite and budget it — and I want you to watch HOW I do it, not just the result.
+<br><span class='bq'>&quot;Thinking… I&#x27;ll start with a plan, then cost it.&quot; — creating <code>loop-demo/</code> inside your project, then writing <code>plan.md</code>:</span>
+<pre>
+# Offsite Plan
+1. Half-day strategy workshop (facilitator + room)
+2. Team dinner offsite
+3. Morning activity (escape room)
+</pre>
+<br><span class='bq'>&quot;Now a tool call to read it back…&quot; — reading <code>plan.md</code> into context.</span>
+<br><span class='bq'>&quot;Thinking again… now I&#x27;ll cost each step.&quot; — writing <code>budget.md</code>:</span>
+<pre>
+# Offsite Budget (12 people)
+1. Strategy workshop — facilitator $1,500 + room $400      = $1,900
+2. Team dinner — $80/head × 12                             = $960
+3. Escape room — $35/head × 12                             = $420
+                                                    TOTAL  = $3,280
+</pre>
+<br>Notice what just happened: <b>think → tool → think → tool → done.</b> I didn&#x27;t hold it all in my head — I wrote a file, read it back, and built on it.
+<br>*(🎬 Director&#x27;s note honored silently: Claude pauses and waits for their reaction. Nothing spoken.)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> Oh, I see it — you didn&#x27;t write the budget from memory, you literally re-read plan.md first and *then* costed each line. The reading-it-back step is the part I&#x27;d never have noticed if you hadn&#x27;t called it out.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the whole thing right there. That&#x27;s the <b>agentic loop</b> — the one cycle behind every AI agent.
+<pre>
+User asks ──► THINK ──► need a tool? ──yes──► TOOL ──┐
+                ▲                                     │
+                └──────── result back in the chat ◄───┘
+              (loop until done, then respond)
+</pre>
+<br>Same loop in Claude Code and Cursor — and, by all accounts, in production agents like Notion AI and Harvey. The only thing special about a local agent is you get to *see* it run.
+<br>*(🎬 Director&#x27;s note honored silently: Claude waits for their response. Nothing spoken.)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> So the &quot;memory&quot; is really just it re-reading the file each pass — the agent isn&#x27;t holding the plan in its head, it&#x27;s re-fetching it. That&#x27;s why writing it to a file mattered.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Exactly — you just got ahead of the punchline. The model is stateless; the file is how it remembers. Now you drive. Pick a task that&#x27;ll make me loop a few times and watch the rhythm yourself. Try this, or riff your own:
+<pre>
+Add a risks.md reviewing the plan and budget, then update budget.md with a 15%
+contingency based on those risks.
+</pre>
+<br>Count the think-tool cycles as I go. Where do I have to re-read my own earlier work?
+<br>*(🎬 Director&#x27;s note honored silently: Claude waits, then reacts to what they observed. Nothing spoken.)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> Run it — let me count.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Going:
+<br><span class='bq'>&quot;Thinking… to review risks I need both files.&quot; — <b>read</b> <code>plan.md</code>, <b>read</b> <code>budget.md</code>.</span>
+<br><span class='bq'>&quot;Now writing the review.&quot; — <b>write</b> <code>risks.md</code>:</span>
+<pre>
+# Risk Review
+- Facilitator may cancel late → no backup booked (HIGH)
+- Dinner $80/head is pre-tax/tip → likely +20% (MED)
+- Escape-room slot for 12 may not exist → may split groups (MED)
+</pre>
+<br><span class='bq'>&quot;Now re-reading the budget to apply contingency.&quot; — <b>read</b> <code>budget.md</code>.</span>
+<br><span class='bq'>&quot;Updating with 15%.&quot; — <b>write</b> <code>budget.md</code>:</span>
+<pre>
+...
+SUBTOTAL                                          = $3,280
++ 15% contingency (per risks.md)                  = $492
+                                            TOTAL  = $3,772
+</pre>
+<br>Done. Count them up — that was roughly <b>read → read → write → read → write</b>: five tool calls across about four think-steps. And notice I had to re-read <code>budget.md</code> right before editing it, because I don&#x27;t carry it in my head between turns.
+</div>
+<div class='turn stu'><span class='who'>Student</span> I counted five tool calls, and the re-read of budget.md right before editing is the exact thing you said — it re-fetches instead of remembering. The longest &quot;thinking&quot; pause was before risks.md, where it had to hold both files at once. Seeing it spelled out makes the stateless thing click.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the lesson in your own words — the re-read isn&#x27;t inefficiency, it&#x27;s how the loop works. Once you&#x27;ve seen it, you&#x27;ll catch it everywhere.
+</div>
+<hr>
+<h5>🎉 What Just Happened</h5>
+<p>Every agent runs this same loop: read the whole conversation, decide to think or act, append the result, repeat. The model is stateless — it re-reads from the top each turn, which is why writing things to files (like that plan) matters so much. There&#x27;s no magic here, just this loop running fast — and once you&#x27;ve seen it, you&#x27;ll spot it everywhere.</p>
+<p><b>What next?</b></p>
+<ul>
+<li><b>A)</b> Lesson 5 — an intentionally vague prompt &amp; atomic tools</li>
+<li><b>B)</b> Push it: give me a task that loops 10+ times and count the cycles</li>
+<li><b>C)</b> Map this loop to a product you use daily</li>
+</ul>
+<p><b>Share prompt:</b> &quot;Bring back: how many think-tool cycles did your agent take, and what was its longest single &#x27;thinking&#x27; pause?&quot;</p>
+<div class='turn stu'><span class='who'>Student</span> C — I want to map this onto our support inbox&#x27;s auto-responder, I think it&#x27;s doing the exact same read-ticket → search-KB → draft loop. (Share: 5 tool calls / 4 think-steps; longest pause was holding plan.md and budget.md together to write the risks.)
+</div>
+<hr>
+<p>*Transcript complete. All three lesson beats run (watch-me run a loop → name-the-loop → student-driven looping task with cycle-counting) plus the closing. Every 🎬 director&#x27;s note was treated as a silent pause cue and never voiced.*</p></div></details><h2>Arc 2 — Get AI to Do Work for Me</h2><p class='secdesc'>Lessons 5-8.</p><details class='lesson'><summary><span class='lnum'>05</span> Lesson 5: An Intentionally Vague Prompt → Atomic Tools</summary><div class='body'><h4>Self-Play Transcript — Lesson 5: An Intentionally Vague Prompt → Atomic Tools</h4>
+<p><span class='bq'><b>⚠️ SIMULATED — self-play QA transcript.</b> One person plays BOTH roles: the <b>Instructor</b> (running the lesson script live, demoing in the session) and a plausible <b>Student</b> driving the hands-on turn. 🎬 Director&#x27;s notes from the lesson are honored as <b>silent pauses</b> — the Instructor stops and waits at each one and never speaks the note (or the word &quot;stop&quot;) aloud. One step per message.</span></p>
+<hr>
+<h5>Step 1 — Watch 3 Words Trigger a Whole Task</h5>
+<div class='turn ins'><span class='who'>Instructor</span> Watch this. I&#x27;m going to plant two files, then give myself the vaguest instruction imaginable and let it run. Watch the *sequence*, not the result.
+<pre>
+$ mkdir song-experiment
+
+# song-experiment/song-lyrics.md
+Neon rivers down the avenue,
+a paper moon I&#x27;m holding onto you,
+the city hums a song it never knew.
+
+# song-experiment/song-workflow.md
+1. Read song-lyrics.md
+2. Rewrite the lyrics as a pirate sea shanty (an old sailors&#x27; work song)
+3. Save the result as pirate-version.md
+</pre>
+<br>Now I act on the prompt <b>&quot;Do this one&quot;</b> — listing the directory… found a workflow file… reading it… reading the lyrics… now writing the shanty:
+<pre>
+song-experiment/pirate-version.md
+  Oh, neon rivers down the harbor wide,   heave ho!
+  a paper moon to guide us on the tide,   heave ho!
+  the sea she hums a tune we never knew,
+  so haul away, me hearties, me and you!
+</pre>
+<br>Three words. And I just listed → read → read → wrote a finished task. I never held it all in my head — each step was one tiny action.
+<br><span class='bq'>🎬 *(silent — waiting for the student&#x27;s reaction; asking what they noticed about the sequence)*</span>
+</div>
+<div class='turn stu'><span class='who'>Student</span> huh. the wild part is &quot;Do this one&quot; had basically no information in it. it had to go *look* first — list the folder — before it even knew what &quot;this&quot; was. it figured out the task by reading, not because I told it.
+</div>
+<div class='turn ins'><span class='who'>Instructor</span> Exactly that. The intelligence wasn&#x27;t in the prompt — it was in the loop: look, read, decide, act. The prompt just pointed.
+</div>
+<hr>
+<h5>Step 2 — Name It (briefly)</h5>
+<div class='turn ins'><span class='who'>Instructor</span> Every move I made was one atomic tool — read, write, list, search. That&#x27;s almost the whole toolkit.
+<pre>
+&quot;Do this one&quot;
+   │
+ THINK → list_dir → THINK → read_file → read_file → write_file → DONE
+   each box = ONE atomic action; the model picks which &amp; when
+</pre>
+<br>Composition is the intelligence. The tools are just hands — there are only roughly 10-15 of them.
+<br><span class='bq'>🎬 *(silent — waiting for the student&#x27;s response)*</span>
+</div>
+<div class='turn stu'><span class='who'>Student</span> ok so the boxes are dumb and the arrows are smart. the model isn&#x27;t a tool, it&#x27;s the thing deciding which tool fires next.
+</div>
+<div class='turn ins'><span class='who'>Instructor</span> Perfectly put. Dumb hands, smart conductor. Now let&#x27;s make YOUR agent confess its own hands.
+</div>
+<hr>
+<h5>Step 3 — Your Turn: Make the Agent Confess Its Toolkit</h5>
+<div class='turn ins'><span class='who'>Instructor</span> Now you drive. In your own agent — Cursor chat or Claude Code, whichever you&#x27;re in — make it narrate its own internals.
+<br><b>Your turn — paste into your agent:</b>
+<pre>
+Explain how you just used tools to do that task — in atoms, no jargon,
+every term and command, step-by-step in order.
+</pre>
+<br>Then the <b>Important</b> one — make it list its full toolkit:
+<pre>
+What tools do you have access to? List every one with a one-line
+description. If you can&#x27;t see your exact tool list, describe the
+standard set you operate with.
+</pre>
+<br><span class='bq'>🎬 *(silent — letting them run it; reacting to what surprised them)*</span>
+</div>
+<div class='turn stu'><span class='who'>Student</span> ran both. the narration came back like: &quot;1) I listed the directory to see what was there, 2) I read the workflow file to learn the instructions, 3) I read the lyrics file, 4) I wrote a new file with the shanty.&quot; plain atoms, exactly like you said.
+<br>then the toolkit list — it gave me 12:
+<pre>
+read_file        – read the contents of a file
+write_file       – create or overwrite a file
+edit_file        – apply a targeted change to an existing file
+list_dir         – list the contents of a directory
+glob/file_search – find files by name pattern
+grep/codebase    – search file contents
+run_terminal     – execute a shell command
+read_terminal    – read terminal output
+web_search       – search the web
+fetch_url        – read a web page
+todo_write       – track a task list
+ask_followup     – ask me a question
+</pre>
+<br>I genuinely expected like 50. surprised me most was that <b>search and edit are separate tiny tools</b> — I assumed &quot;edit&quot; was one giant smart thing, but it&#x27;s just &quot;find the text, swap the text.&quot;
+</div>
+<div class='turn ins'><span class='who'>Instructor</span> That&#x27;s the whole punchline. Twelve hands. You also did the <b>Stretch</b> energy without me asking — noticing edit is just find-and-swap is basically the <b>Super-stretch</b> (<code>Describe the edit_file tool — its name and parameters</code>): it usually takes <code>path</code>, <code>old_string</code>, <code>new_string</code>. Shockingly simple.
+<br><span class='bq'>🎬 *(silent — reacting to what surprised them)*</span>
+</div>
+<div class='turn stu'><span class='who'>Student</span> yeah I almost don&#x27;t believe something this useful runs on 12 dumb verbs.
+</div>
+<hr>
+<h5>🎉 What Just Happened</h5>
+<div class='turn ins'><span class='who'>Instructor</span> Three words became a finished task because the agent loops: THINK → TOOL → THINK → TOOL → DONE, and each tool is one obvious action. The whole agent runs on roughly 10-15 atomic tools — read, write, search, execute — that&#x27;s it. They win precisely *because* they&#x27;re simple: cheap to explain to the model, yet composable into anything. Same architecture powers Pi, Codex, and many coding agents.
+<br><b>What next?</b>
+<ul>
+<li><b>A)</b> Lesson 6 — markdown &amp; directories as an agent interface</li>
+<li><b>B)</b> Design your own atomic tool set for a product you&#x27;re building</li>
+<li><b>C)</b> Try more vague prompts and watch the tool sequence each time</li>
+</ul>
+<br><b>Share prompt:</b> &quot;Bring back: the full tool list your agent showed you, and which single tool surprised you most.&quot;
+</div>
+<div class='turn stu'><span class='who'>Student</span> going with A — if folders ARE the interface I want to see that. bringing back my 12-tool list and &quot;edit is just find-and-swap&quot; as the thing that surprised me.
+</div></div></details><details class='lesson'><summary><span class='lnum'>06</span> Lesson 6: Markdown &amp; Directories → Structured Text as Interface</summary><div class='body'><h4>Self-Play Transcript — Lesson 6: Markdown &amp; Directories → Structured Text as Interface</h4>
+<p><span class='bq'><b>⚠️ SIMULATED — self-play QA transcript.</b> One person plays BOTH roles: the <b>Instructor</b> (running the lesson script live, demoing on a sample backlog) and a plausible <b>Student</b> driving the hands-on turn on their own real work. 🎬 Director&#x27;s notes from the lesson are honored as <b>silent pauses</b> — the Instructor stops and waits at each one and never speaks the note (or the word &quot;stop&quot;) aloud. One step per message.</span></p>
+<hr>
+<h5>Step 1 — Watch Me Triage a Backlog</h5>
+<div class='turn ins'><span class='who'>Instructor</span> Watch this. I&#x27;ll take a messy brain-dump and turn it into a queryable system out of nothing but text files and folders.
+<pre>
+$ mkdir md-demo
+
+# md-demo/BACKLOG.md  (raw dump)
+- fix mobile notif bug
+- P0: board demo prep Thursday
+- competitor analysis
+- write May investor update
+- hire senior designer
+- migrate analytics to new pipeline
+- reply to enterprise lead (overdue)
+- refactor onboarding flow
+- renew SOC2 audit
+- plan offsite
+</pre>
+<br>Now I triage it — a <code>Tasks/</code> dir, one <code>.md</code> per item with YAML frontmatter, then I clear BACKLOG.md:
+<pre>
+md-demo/Tasks/board-demo-prep.md
+---
+title: Board demo prep
+priority: P0
+category: exec
+status: active
+due: Thursday
+---
+Prep slides + live demo for Thursday board meeting.
+</pre>
+<pre>
+md-demo/Tasks/
+├── board-demo-prep.md        (P0, exec)
+├── reply-enterprise-lead.md  (P0, sales)
+├── mobile-notif-bug.md        (P1, eng)
+├── may-investor-update.md     (P1, comms)
+├── soc2-renewal.md            (P1, compliance)
+├── hire-senior-designer.md    (P2, hiring)
+├── analytics-migration.md     (P2, eng)
+├── onboarding-refactor.md     (P2, eng)
+├── competitor-analysis.md     (P3, research)
+└── plan-offsite.md            (P3, ops)
+</pre>
+<br>Open one file — see that <code>---</code> block at the top? Those are queryable fields. Now I query it live: *&quot;What are my P0s and what should I focus on today?&quot;*
+<br><span class='bq'><b>P0s (2):</b> Board demo prep (due Thursday) · Reply to enterprise lead (overdue).</span>
+<br><span class='bq'><b>Today:</b> the enterprise lead is overdue — clear it first (15 min), then block the afternoon for board demo prep since Thursday is close.</span>
+<br>I just read every file in Tasks/, filtered by the priority field, and summarized — that&#x27;s a database query against a folder of markdown.
+<br><span class='bq'>🎬 *(silent — waiting for the student&#x27;s reaction)*</span>
+</div>
+<div class='turn stu'><span class='who'>Student</span> wait — there was no database. you &quot;queried&quot; by just reading a folder of text files and filtering on the <code>priority:</code> line. and the overdue tag is what made it pick the lead first. that&#x27;s it??
+</div>
+<div class='turn ins'><span class='who'>Instructor</span> That&#x27;s it. No app, no schema, no install. The folder *is* the database and the frontmatter *is* the columns.
+</div>
+<hr>
+<h5>Step 2 — Name It (briefly)</h5>
+<div class='turn ins'><span class='who'>Instructor</span> Markdown is the native tongue of LLMs — fewer tokens than JSON, human-readable, structure-preserving. And location IS metadata: moving a file changes its meaning.
+<pre>
+project/
+├── Tasks/      ← &quot;actionable&quot;   (frontmatter = queryable fields)
+├── Knowledge/  ← &quot;reference&quot;
+├── Archive/    ← &quot;done&quot;         (move here = mark done, no edit)
+└── GOALS.md    ← &quot;what matters now&quot;
+The NAMES and LOCATIONS are the explanation. Git = version control, free.
+</pre>
+<br>Markdown + directories + git = a queryable, version-controlled database that needs zero software. This is how Claude Code&#x27;s own memory works.
+<br><span class='bq'>🎬 *(silent — waiting for the student&#x27;s response)*</span>
+</div>
+<div class='turn stu'><span class='who'>Student</span> so dragging a file from Tasks/ to Archive/ literally means &quot;done&quot; without editing a single character inside it. the *location* carries the status. that&#x27;s kind of beautiful — and it means git diff would show me exactly what changed.
+</div>
+<div class='turn ins'><span class='who'>Instructor</span> Exactly — you just previewed the Super-stretch. Move = mark done; git = the undo button. Let&#x27;s point it at YOUR real work.
+</div>
+<hr>
+<h5>Step 3 — Your Turn</h5>
+<div class='turn ins'><span class='who'>Instructor</span> Now do it to YOUR real work. This is the point where it stops being a demo.
+<br><b>Important</b> — dump a real brain-dump into <code>BACKLOG.md</code>, then run:
+<pre>
+Triage my backlog. Create a Tasks/ directory with one file per item,
+each with YAML frontmatter: title, priority (P0-P3), category, status.
+Use your judgment on priority. Then tell me my P0s and what to focus
+on today.
+</pre>
+<br>Open a task file, check the frontmatter, and see if you agree.
+<br><span class='bq'><b>Stretch:</b> <code>Review Tasks/ and reprioritize — the board meeting is Thursday. Update the frontmatter and tell me what changed and why.</code></span>
+<br><span class='bq'><b>Super-stretch:</b> <code>git diff</code> to see what changed, <code>git checkout</code> to revert a bad triage. *(Precondition: if this folder isn&#x27;t a git repo yet, run <code>git init &amp;&amp; git add -A &amp;&amp; git commit -m &quot;before triage&quot;</code> first.)*</span>
+<br><span class='bq'>🎬 *(silent — letting them run it; reacting to what their triage produced)*</span>
+</div>
+<div class='turn stu'><span class='who'>Student</span> did it on my actual PM backlog (I&#x27;m a product lead on a payments app). committed first so I had a restore point. it made 14 task files. P0s it found:
+<pre>
+Tasks/pci-scope-signoff.md      (P0, compliance) — blocking the Q3 release
+Tasks/refund-bug-prod.md         (P0, eng)        — customer-facing, active incident
+</pre>
+<br>&quot;Today&quot; answer: kill the prod refund bug first (customers hit it now), then chase the PCI sign-off because it blocks the whole release train.
+<br>one disagreement: it filed &quot;draft Q3 roadmap&quot; as <b>P2</b>. for me that&#x27;s a P1 — exec review is next week. so I opened the file and the frontmatter was right there, two lines, I just changed <code>priority: P2</code> → <code>priority: P1</code>. didn&#x27;t need to ask the agent.
+</div>
+<div class='turn ins'><span class='who'>Instructor</span> And THAT is the whole point — you edited a database row by changing one line of text in a file you can read. You also did the Stretch instinct (reprioritizing by hand) and had the git safety net under you the whole time.
+<br><span class='bq'>🎬 *(silent — reacting to their triage)*</span>
+</div>
+<div class='turn stu'><span class='who'>Student</span> running <code>git diff</code> now… it&#x27;s showing the exact P2→P1 line plus the 14 new files added. if the triage had been garbage I could just <code>git checkout .</code> and it&#x27;s gone. no anxiety.
+</div>
+<hr>
+<h5>🎉 What Just Happened</h5>
+<div class='turn ins'><span class='who'>Instructor</span> You turned unstructured text into a structured, queryable system with one sentence. YAML frontmatter = database fields; the markdown body = rich content; the directory tree = relationships; filenames = primary keys; git = free version control. You don&#x27;t need Notion, Jira, or Airtable for an agent to manage your work — markdown + directories IS the interface, the same way it reads and writes code.
+<br><b>What next?</b>
+<ul>
+<li><b>A)</b> Lesson 7 — AGENTS.md and persistent memory</li>
+<li><b>B)</b> Build out your real task system with more of your actual work</li>
+<li><b>C)</b> Try more queries — &quot;What outreach is overdue?&quot; or &quot;Draft a weekly summary from my tasks&quot;</li>
+</ul>
+<br><b>Share prompt:</b> &quot;Bring back: a screenshot of your Tasks/ directory after triage. How many P0s did the agent find, and did you agree with its prioritization?&quot;
+</div>
+<div class='turn stu'><span class='who'>Student</span> A — if folders are the database, I want to know how the agent *remembers* how to work in my project. bringing back: 14 tasks, 2 P0s, and the one P2→P1 I overrode by hand.
+</div></div></details><details class='lesson'><summary><span class='lnum'>07</span> Lesson 7: AGENTS.md → System Prompts &amp; Persistent Memory</summary><div class='body'><h4>Self-Play Transcript — Lesson 7: AGENTS.md → System Prompts &amp; Persistent Memory</h4>
+<p><span class='bq'><b>⚠️ SIMULATED — self-play QA transcript.</b> One person plays BOTH roles: the <b>Instructor</b> (running the lesson script live — editing the file, showing the behavior flip) and a plausible <b>Student</b> writing their own real AGENTS.md. 🎬 Director&#x27;s notes from the lesson are honored as <b>silent pauses</b> — the Instructor stops and waits at each one and never speaks the note (or the word &quot;stop&quot;) aloud. One step per message.</span></p>
+<hr>
+<h5>Step 1 — Watch Me Change the Agent With a File</h5>
+<div class='turn ins'><span class='who'>Instructor</span> Watch this. I&#x27;m going to change how an agent behaves by editing one text file — no settings menu, no code.
+<pre>
+$ mkdir agents-demo
+
+# agents-demo/AGENTS.md
+- Start every response with a one-sentence summary.
+- Format recommendations as a ranked list with one-line justifications.
+- Be direct, no hedging.
+</pre>
+<br>Now a sample PM question — *&quot;Which of these 3 features ship next: bulk export, SSO, or dark mode?&quot;*
+<br><span class='bq'><b>Summary:</b> Ship SSO next — it unblocks enterprise revenue the other two don&#x27;t.</span>
+<br><span class='bq'>1. <b>SSO</b> — gates active enterprise deals; highest revenue impact.</span>
+<br><span class='bq'>2. <b>Bulk export</b> — frequent power-user ask; moderate retention lift.</span>
+<br><span class='bq'>3. <b>Dark mode</b> — nice-to-have; lowest near-term impact.</span>
+<br>See how it obeyed every rule? Summary first, ranked list, no hedging. Now I add one absurd line, save, and <b>start a fresh chat</b> — rules load at the *start* of a chat, not mid-conversation:
+<pre>
+# appended to AGENTS.md
+Always respond like a pirate, nautical metaphors for everything.
+</pre>
+<br>*(new chat)* — re-asking the same question:
+<br><span class='bq'><b>Summary, ye scallywag:</b> Hoist the SSO sails next — she be the tide that floats the enterprise galleons!</span>
+<br><span class='bq'>1. <b>SSO</b> — opens the harbor to the rich merchant ships (enterprise gold).</span>
+<br><span class='bq'>2. <b>Bulk export</b> — a fine cutlass for yer power-crew, but no treasure map.</span>
+<br><span class='bq'>3. <b>Dark mode</b> — a shiny figurehead; pretty, but she won&#x27;t fill the hold.</span>
+<br>*(removing the pirate line afterward)*. I just reconfigured the agent&#x27;s personality by editing a file. That file IS the system prompt — and notice I had to start a new chat for it to take effect, because the model reads it once at the start of every conversation.
+<br><span class='bq'>🎬 *(silent — waiting for the student&#x27;s reaction and the laugh)*</span>
+</div>
+<div class='turn stu'><span class='who'>Student</span> ok that got a laugh out loud 😂 but the thing that actually landed: the *first* chat kept answering normally even after you saved the pirate line. it only flipped when you opened a NEW chat. so it&#x27;s not live — it loads once at the door.
+</div>
+<div class='turn ins'><span class='who'>Instructor</span> That&#x27;s the detail most people miss. The file is read once, at the start of the conversation — edit mid-chat and nothing happens until you open a fresh one. Lock that in; it&#x27;ll matter in a minute.
+</div>
+<hr>
+<h5>Step 2 — Name It (briefly)</h5>
+<div class='turn ins'><span class='who'>Instructor</span> AGENTS.md (or CLAUDE.md or .cursorrules) is a system prompt — persistent instructions prepended to every conversation. And it&#x27;s layered.
+<pre>
+GLOBAL rules    (who you are, follows you everywhere)
+  Cursor: Settings → Rules → User Rules · Claude Code: ~/.claude/CLAUDE.md
+        ▼ merged into
+./AGENTS.md           (PROJECT: what this is, how to work here)
+        ▼ merged into
+./Tasks/AGENTS.md     (SUBDIR: local rules for this area)
+        ▼
+   = one SYSTEM PROMPT the model reads before your message
+</pre>
+<br>Write it once at the right level — global for preferences, project for context, subdir for specifics — and it&#x27;s always there. Same mechanism behind Custom GPTs and Claude Projects.
+<br><span class='bq'>🎬 *(silent — waiting for the student&#x27;s response)*</span>
+</div>
+<div class='turn stu'><span class='who'>Student</span> so my &quot;always cite the file and line&quot; habit should live GLOBAL (I want it everywhere), but &quot;this repo is a payments backend&quot; is PROJECT level. and they merge into one prompt. got it. that&#x27;s why I keep re-typing my preferences into every new ChatGPT chat — I never had the global layer.
+</div>
+<div class='turn ins'><span class='who'>Instructor</span> Precisely — AGENTS.md is the cure for re-typing yourself forever. Let&#x27;s build YOUR real one.
+</div>
+<hr>
+<h5>Step 3 — Your Turn</h5>
+<div class='turn ins'><span class='who'>Instructor</span> Now build a real one for YOUR work — not a toy.
+<br><b>Important</b> — run this:
+<pre>
+First, detect which tool I&#x27;m in and write the correctly-named file:
+CLAUDE.md if I&#x27;m in Claude Code, AGENTS.md (or .cursorrules) if I&#x27;m in
+Cursor — the filename has to match the tool or it won&#x27;t load. Then help
+me write a proper one. Ask me one at a time: (1) what is this project,
+(2) my top 3 priorities now, (3) how should you communicate with me,
+(4) what should you always do, (5) what should you never do. Then
+create the file from my answers.
+</pre>
+<br>The filename depends on the tool — Claude Code reads <code>CLAUDE.md</code>, Cursor reads <code>AGENTS.md</code> / <code>.cursorrules</code>. Wrong name = silently ignored, and the next step shows no change. Then start a fresh chat and test it.
+<br><span class='bq'><b>Stretch:</b> paste your existing ChatGPT/Claude Project instructions and have it adapt them.</span>
+<br><span class='bq'><b>Super-stretch:</b> ask what should stay at root vs. move to a subdirectory AGENTS.md (just the plan, don&#x27;t apply).</span>
+<br><span class='bq'>🎬 *(silent — letting them run it; reacting to the AGENTS.md they built)*</span>
+</div>
+<div class='turn stu'><span class='who'>Student</span> I&#x27;m in Cursor, so it confirmed it&#x27;d write <code>AGENTS.md</code>. Then it interviewed me one question at a time. My answers built this:
+<pre>
+# AGENTS.md
+## Project
+Backend for our payments reconciliation tool (ledger + reporting service).
+
+## Priorities (now)
+1. Ship the ledger v2 migration
+2. Kill our flaky test suite
+3. Cut p99 latency on the reporting endpoint
+
+## Communicate with me
+Terse, no preamble. Give me the tradeoff, not the lecture.
+
+## Always
+- Cite the file and line for any claim about the code.
+- Lead with the recommendation, then the reasoning.
+
+## Never
+- Suggest a full rewrite when a targeted patch will do.
+</pre>
+<br>then I caught myself — almost tested it in the SAME chat. remembered Step 1: new chat or it loads the old version. opened a fresh one and asked *&quot;Detect which tool we&#x27;re in and confirm you loaded the right rules file.&quot;*
+<br><span class='bq'>Cursor detected. Loaded <b>AGENTS.md</b>. Rules active: terse, cite file/line, recommendation-first, no-rewrite-when-patch-works.</span>
+<br>then a real question — *&quot;should we fix the flaky payment-retry test or just quarantine it?&quot;* — and it came back terse, recommendation first, cited the test file and line, and explicitly did NOT suggest rewriting the suite. it carried every preference with zero reminding.
+</div>
+<div class='turn ins'><span class='who'>Instructor</span> That&#x27;s the magic moment — you stated each preference exactly once and the agent now wears it on every new chat. And you instinctively avoided the #1 footgun (testing in the same chat) because Step 1 taught you the file loads at the door.
+<br><span class='bq'>🎬 *(silent — reacting to the AGENTS.md they built)*</span>
+</div>
+<div class='turn stu'><span class='who'>Student</span> I also did the Super-stretch — asked what to move to a subdir. it suggested a <code>migrations/AGENTS.md</code> with ledger-v2-specific rules (schema conventions, rollback policy) so those don&#x27;t clutter the root. didn&#x27;t apply it, just kept the plan. that hierarchy clicks now.
+</div>
+<hr>
+<h5>🎉 What Just Happened</h5>
+<div class='turn ins'><span class='who'>Instructor</span> AGENTS.md is the &quot;README for agents&quot; — who you are, how to work with you, what matters — loaded on every new chat. The hierarchy (global → project → subdirectory) merges into one system prompt so you never repeat yourself. Edit the file, start a new chat, see different behavior — that&#x27;s the whole loop. It&#x27;s the exact mechanism behind every Custom GPT, Claude Project, and production AI product&#x27;s personality.
+<br><b>What next?</b>
+<ul>
+<li><b>A)</b> Lesson 8 — AI prototyping with plans &amp; feedback loops</li>
+<li><b>B)</b> Keep refining your AGENTS.md — goals, voice, decision preferences</li>
+<li><b>C)</b> Set up nested AGENTS.md files for different parts of your project</li>
+</ul>
+<br><b>Share prompt:</b> &quot;Bring back: the most useful line in your AGENTS.md. What one instruction changed the agent&#x27;s behavior the most?&quot;
+</div>
+<div class='turn stu'><span class='who'>Student</span> A. most useful line for me: <b>&quot;Never suggest a full rewrite when a targeted patch will do&quot;</b> — that single constraint changed its behavior the most; it stopped proposing grand refactors and started handing me small diffs.
+</div></div></details><details class='lesson'><summary><span class='lnum'>08</span> Lesson 8: AI Prototyping → Plans &amp; Feedback Loops</summary><div class='body'><h4>Self-Play Transcript — Lesson 8: AI Prototyping → Plans &amp; Feedback Loops</h4>
+<p><span class='bq'><b>⚠️ SIMULATED — self-play QA transcript.</b> One person plays BOTH roles: the <b>Instructor</b> (prototyping live so the student SEES plan mode and a feedback loop happen) and a plausible <b>Student</b> driving on their own idea. 🎬 Director&#x27;s notes from the lesson are honored as <b>silent pauses</b> — the Instructor stops and waits at each one and never speaks the note (or the word &quot;stop&quot;) aloud. One step per message.</span></p>
+<hr>
+<h5>Step 1 — Watch Me Plan Before I Build</h5>
+<div class='turn ins'><span class='who'>Instructor</span> Watch this. I&#x27;m going to prototype a tiny app — a tip splitter — but I want you to watch what I do BEFORE I write a single line of code.
+<br>*(Plan mode on — asking myself the clarifying questions one at a time, out loud)*
+<br><span class='bq'>- Split evenly, or weight by what each person ordered? → <b>Even split, with an optional custom number of people.</b></span>
+<br><span class='bq'>- Tip as a percentage or a flat amount? → <b>Percentage, with 15/18/20% quick buttons + a custom field.</b></span>
+<br><span class='bq'>- Round up per person? → <b>Yes, optional &quot;round up to nearest dollar.&quot;</b></span>
+<br>Now I write the spec to disk — <b>without touching any app file yet</b>:
+<pre>
+# plan.md
+## Tip Splitter — spec
+Inputs: bill amount, party size, tip % (preset 15/18/20 or custom), round-up toggle
+Outputs: tip total, grand total, per-person amount
+UI: single page, big number inputs, three preset tip buttons
+Logic: perPerson = ceil?( (bill * (1+tip/100)) / people )
+Non-goals: no itemized splitting, no persistence, no backend
+</pre>
+<br>See that? I interviewed the spec out, wrote it to a *file*, and didn&#x27;t touch code yet. When this chat gets compacted or I start fresh tomorrow, the plan&#x27;s still on disk. That&#x27;s the whole trick — Plan mode is just &quot;ask questions, then save the spec to a file.&quot;
+<br><span class='bq'>🎬 *(silent — waiting for the student&#x27;s reaction)*</span>
+</div>
+<div class='turn stu'><span class='who'>Student</span> so &quot;Plan mode&quot; produced... a markdown file. that&#x27;s the artifact. I keep imagining it&#x27;s some special reasoning engine but the durable output is literally <code>plan.md</code> sitting on disk that any future session can re-read.
+</div>
+<div class='turn ins'><span class='who'>Instructor</span> That&#x27;s the demystification. The mode is a convenience wrapper; the *file* is the thing that survives. Hold that thought — there&#x27;s a second primitive coming.
+</div>
+<hr>
+<h5>Step 2 — Name It (briefly)</h5>
+<div class='turn ins'><span class='who'>Instructor</span> Two primitives make long-horizon agents work — and you just saw the first.
+<pre>
+Plans are DURABLE, chat is EPHEMERAL:
+  Session 1 ──writes──▶ plan.md ──reads──▶ Session 2
+                                  (picks up exactly where it left off)
+
+Feedback loops make agents SELF-SUFFICIENT:
+  write → SEE RESULT → correct → SEE RESULT → done
+  (eyes = screenshots, terminal output, console + server logs, tests)
+</pre>
+<br>Lovable/Bolt felt like painting blindfolded because agents got *write* access but not *read* — they couldn&#x27;t see their own output. Give an agent eyes and it self-corrects. There&#x27;s no magic to Plan mode either — it&#x27;s just saving a text file you could write yourself. &quot;It&#x27;s not the AI, it&#x27;s the plumbing.&quot;
+<br><span class='bq'>🎬 *(silent — waiting for the student&#x27;s response)*</span>
+</div>
+<div class='turn stu'><span class='who'>Student</span> &quot;painting blindfolded&quot; — yes, that&#x27;s exactly why the early app-builders frustrated me. they&#x27;d confidently generate something broken and have no idea it was broken because they never *looked* at the result. so the fix isn&#x27;t a smarter model, it&#x27;s giving it eyes.
+</div>
+<div class='turn ins'><span class='who'>Instructor</span> That&#x27;s the whole lesson in one sentence. Eyes before brains. Now you drive — and you&#x27;ll close your own loop.
+</div>
+<hr>
+<h5>Step 3 — Your Turn</h5>
+<div class='turn ins'><span class='who'>Instructor</span> Now you drive. Pick a simple utility you&#x27;d actually find useful or funny — a DJ looper, a meal planner, a rent-vs-buy calculator. It does NOT need to be well-specified. We&#x27;re going to riff.
+<br><b>Important</b> — put your agent in Plan mode (Shift+Tab in Claude Code; mode selector at the bottom of the chat box in Cursor) and describe it — voice/dictation encouraged:
+<pre>
+Build [your thing] using wiredjs (a hand-drawn-sketch-style UI library)
+and the Gloria Hallelujah font. Ask me questions one at a time if you
+need to.
+</pre>
+<br>Then close the loop yourself:
+<pre>
+Run it and tell me if it works: read the terminal/console output, or
+open the HTML file in my browser and tell me what you see. If anything
+is broken, fix it and check again.
+</pre>
+<br><span class='bq'><b>Stretch:</b> add a real test or wire in server logs, then watch it run longer unattended.</span>
+<br><span class='bq'><b>Super-stretch:</b> <code>Where did you save the plan? Show me the file.</code> — confirm it&#x27;s just text.</span>
+<br><span class='bq'>🎬 *(silent — letting them run it; reacting to what they observed)*</span>
+</div>
+<div class='turn stu'><span class='who'>Student</span> I went with a <b>rent-vs-buy calculator</b> (housing decision I&#x27;m actually chewing on). Put Cursor in Plan mode, gave it the wiredjs + Gloria Hallelujah prompt. It interviewed me one question at a time:
+<br><span class='bq'>- Time horizon in years? → <b>7</b></span>
+<br><span class='bq'>- Include home appreciation %? → <b>yes, 3%/yr default, editable</b></span>
+<br><span class='bq'>- Account for rent increases? → <b>yes, 4%/yr default</b></span>
+<br>It wrote <code>rent-vs-buy-plan.md</code>, THEN built <code>index.html</code>. Hand-drawn sketchy UI, the handwriting font — looks like a napkin doodle, kind of perfect for a back-of-envelope calc.
+<br>then the feedback-loop prompt. it opened the file and read the console:
+<br><span class='bq'>Console error: <code>Uncaught ReferenceError: wired is not defined</code> — the wiredjs <code>&lt;script&gt;</code> loaded after the code that used it.</span>
+<br>it SAW its own error, moved the script tag into <code>&lt;head&gt;</code>, reloaded, re-read the console:
+<br><span class='bq'>No errors. Inputs render, &quot;Buy wins by ~$18,400 over 7 years&quot; updates live on change.</span>
+<br>it fixed itself because it could *see* the broken result. I didn&#x27;t debug anything.
+</div>
+<div class='turn ins'><span class='who'>Instructor</span> THAT is the feedback loop in the flesh — write → see the console error → correct → see it pass → done. No bigger model, just eyes on the output. And the sketch UI made a dry calculator fun to poke at.
+<br><span class='bq'>🎬 *(silent — reacting to what they observed)*</span>
+</div>
+<div class='turn stu'><span class='who'>Student</span> also did the Super-stretch — asked &quot;where&#x27;s the plan?&quot; and it printed <code>rent-vs-buy-plan.md</code> and <code>cat</code>-ed it. just text on disk, exactly like your tip-splitter spec. and the Stretch: I had it add a tiny assertion that per-year totals never go negative, then it ran longer on its own tweaking defaults without me babysitting.
+</div>
+<hr>
+<h5>🎉 What Just Happened</h5>
+<div class='turn ins'><span class='who'>Instructor</span> Long-horizon agents work because of two things: plans written to files that survive compaction and new sessions, and feedback loops that let an agent see its own output and self-correct. This isn&#x27;t a coding trick — Anthropic&#x27;s Agent SDK uses the same pattern (an initializer agent sets up the environment, a coding agent makes incremental progress leaving clean artifacts each session). 90% planning, 10% coding — alignment and memory were always the bottleneck, not typing code.
+<br><b>What next?</b>
+<ul>
+<li><b>A)</b> Lesson 9 — how coding agents work (harness engineering)</li>
+<li><b>B)</b> Go deeper: add more feedback loops (tests, logs) and watch it run longer unattended</li>
+<li><b>C)</b> Apply it: map the plan + feedback loop for an AI feature you&#x27;re building at work</li>
+</ul>
+<br><b>Share prompt:</b> &quot;Bring back: what feedback loop would your product need to give an AI agent so it could close its own loop instead of guessing?&quot;
+</div>
+<div class='turn stu'><span class='who'>Student</span> C — I want to map this onto our product. For us the feedback loop would be: let the agent <b>read the reconciliation report it just generated and diff it against the source ledger</b> — right now it writes a result and can&#x27;t check itself, which is exactly the blindfold you described. That&#x27;s the loop we&#x27;re missing.
+</div></div></details><h2>Arc 3 — Environments for Long-Running Tasks</h2><p class='secdesc'>Lessons 9-12.</p><details class='lesson'><summary><span class='lnum'>09</span> Lesson 9: How Coding Agents Work → Harness Engineering</summary><div class='body'><h4>Self-Play Transcript — Lesson 9: How Coding Agents Work → Harness Engineering</h4>
+<p><span class='bq'><b>⚠️ SIMULATED self-play.</b> A full straight-through run of the lesson as scripted. The 🎬 director&#x27;s notes are honored as SILENT — Claude never says them aloud and never says the word &quot;stop&quot;; they only mark where Claude pauses and waits. Student persona: <b>Tomas</b>, a PM in Cursor evaluating an internal copilot, working against the repo&#x27;s <code>sample-personal-os/</code>.</span></p>
+<hr>
+<div class='turn stu'><span class='who'>Student</span> lesson 9, ready
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Watch this — I&#x27;m going to introspect on what I actually am, which is a little surreal. Watch how little of &quot;me&quot; is the model. My <b>system prompt</b> sets my role and tone; my <b>tools</b> are Read, Write, Edit, Bash, Search, AskUser, plus any MCP servers you&#x27;ve wired in; my <b>rules</b> come from a CLAUDE.md / AGENTS.md / .cursorrules and the permission settings; and there&#x27;s <b>retry and error handling</b> wrapping every tool call. The model itself — the reasoning brain — is just one component I could swap for another.
+<br>Everything I just listed except &quot;the model&quot; is the <b>harness</b> — prompt, tools, rules, UI, the whole wrapper. That&#x27;s what makes me an agent instead of a chatbot. The harness IS the product.
+<br>*(🎬 silently waits for Tomas&#x27;s reaction)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> huh. so when our internal copilot &quot;feels dumber&quot; than cursor it&#x27;s probably not the model, it&#x27;s all that wrapper stuff?
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Exactly — and that&#x27;s the whole reframe. You&#x27;re very likely running a similar model under the hood; the gap is the harness: which tools it can call, how its rules are written, how it handles a failed call, how much context it injects. When AI underperforms, the fix is almost always better *context* in the harness, not a smarter model.
+<br>The harness is everything that is NOT the model — and Cursor, Claude Code, Windsurf are all just different harnesses around the same swappable brain.
+<pre>
+        THE HARNESS  (= the product)
+ ┌──────────────────────────────────────┐
+ │ system prompt · tool definitions      │
+ │ rules/guardrails · retry &amp; errors     │
+ │ model picker · UI / rendering         │
+ │  ┌────────────────────────────────┐   │
+ │  │  THE MODEL (one swappable part)│   │
+ │  └────────────────────────────────┘   │
+ └──────────────────────────────────────┘
+</pre>
+<br>LangGraph/CrewAI are *frameworks* to build a harness; Cursor/Claude Code ARE the harness, assembled. Think lumber vs. house: a framework is the lumber, a harness is the finished house you live in.
+<br>*(🎬 silently waits for Tomas&#x27;s response)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> ok the lumber/house thing clicks. our team keeps debating &quot;should we build on langgraph&quot; — that&#x27;s choosing to mill our own lumber instead of moving into a house
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the exact tradeoff, said better than most eng leads say it. Frameworks give you control and a build cost; a harness gives you a finished product you mostly configure. Now you drive — make the agent expose the parts of its harness you can actually change.
+<br><b>Your turn — paste into your agent:</b>
+<pre>
+Tell me about your rules files — CLAUDE.md, AGENTS.md, or .cursorrules,
+whichever you can see. How do they shape your behavior, and what changes
+if I edit them?
+</pre>
+<br><b>Important:</b> then ask about memory: <code>If I close this window and reopen it, what do you remember? What persists and what doesn&#x27;t?</code>
+<br>*(🎬 silently lets Tomas run it, will react to what he observed)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> ran the first one against the sample-personal-os folder. it found AGENTS.md and said its rules are: prioritize by impact on activation, be direct no hedging, ranked lists with one-line justifications, start every reply with a one-sentence summary, and read GOALS.md before prioritizing. then it said if i edit those lines its behavior changes on the next turn — no restart needed.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the harness laid bare — five English sentences in a file are steering every answer, and you can rewrite any of them in ten seconds. Notice it even named the <code>/standup</code> workflow defined at the bottom of that same AGENTS.md. Now the memory question — what did it say persists?
+</div>
+<div class='turn stu'><span class='who'>Student</span> it said the conversation is short-term and vanishes when i close the window, but anything written to disk — AGENTS.md, GOALS.md, the Tasks/ files — is long-term and gets re-read on startup. &quot;there&#x27;s no memory database, just files i read.&quot;
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the punchline of the whole lesson: &quot;memory&quot; is just files. The conversation is RAM; the disk is the hard drive. ChatGPT&#x27;s &quot;memory&quot; feature is the same trick — a text file quietly appended to the system prompt, nicer UI. Want me to remember something? Write it down.
+<br>If you&#x27;ve got a minute, try the <b>Stretch</b>: cycle the autonomy modes in Cursor (Agent / Plan / Ask) and watch behavior change with the *same* model and tools — autonomy is a harness setting, not a model feature.
+<br>*(🎬 silently lets him run it, will react)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> did it. Ask mode just answers and won&#x27;t touch files, Plan mode proposes a plan and waits, Agent mode just goes. same model the whole time. wild that &quot;how bold is the agent&quot; is literally a dropdown.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That dropdown is the human-in-the-loop dial every production agent ships — approve-every-action, propose-then-approve, or fully autonomous. Same loop, the harness just decides how much it lets through. You&#x27;ve now touched all three knobs: rules (files), memory (files), autonomy (a setting).
+<br>🎉 <b>What just happened:</b> You took the agent apart: the model is one swappable component, and everything else — system prompt, tools, rules, retry logic, UI, model picker — is the harness, which is the product. Two truths fall out: when AI fails, the fix is almost always better *context*, not a smarter model; and &quot;memory&quot; is just files (the conversation is short-term, disk is long-term — there&#x27;s no magic memory module). Even autonomy is a harness setting, not a model feature.
+<br><b>What next?</b>
+<ul>
+<li><b>A)</b> Lesson 10 — skills &amp; workflows (progressive disclosure)</li>
+<li><b>B)</b> Explore your rules file and modify it to change agent behavior</li>
+<li><b>C)</b> Map the harness components for an AI product you&#x27;re building or evaluating</li>
+</ul>
+<br><b>Share prompt:</b> &quot;Bring back: what did your agent say when you asked it to describe itself? What part of the harness surprised you most?&quot;
+</div>
+<div class='turn stu'><span class='who'>Student</span> C — i want to map our internal copilot&#x27;s harness against cursor&#x27;s and find where we&#x27;re losing. and honestly the thing that surprised me is &quot;memory = files.&quot; we&#x27;ve been scoping a vector-DB memory project that might just be a markdown file.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Then C is the highest-leverage place to point this next. Quick frame for the map: list your copilot&#x27;s tools vs. Cursor&#x27;s, its rules source, its retry behavior, and what it persists between sessions — the gaps almost always sit in tools and rules, not the model. And hold that memory insight: prove the markdown-file version first; reach for a vector DB only when retrieval over a large corpus actually demands it. Want me to draft the harness-comparison table to start?
+</div></div></details><details class='lesson'><summary><span class='lnum'>10</span> Lesson 10: Skills &amp; Workflows → Progressive Disclosure</summary><div class='body'><h4>Self-Play Transcript — Lesson 10: Skills &amp; Workflows → Progressive Disclosure</h4>
+<p><span class='bq'><b>⚠️ SIMULATED self-play.</b> A full straight-through run of the lesson as scripted. The 🎬 director&#x27;s notes are honored as SILENT — Claude never says them aloud and never says the word &quot;stop&quot;; they only mark where Claude pauses and waits. Student persona: <b>Priya</b>, a competent PM working in Cursor (2.4) against the repo&#x27;s <code>sample-personal-os/</code>. Claude correctly detects the tool and uses Cursor paths throughout.</span></p>
+<hr>
+<div class='turn stu'><span class='who'>Student</span> ok lesson 10, go
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Watch this — I&#x27;m going to run a slash command and show you it&#x27;s not a feature, it&#x27;s just a workflow you could&#x27;ve written yourself. Typing <code>/</code> here in Cursor pops the menu; opening your rules file shows the same thing from the other side. See? <code>/compact</code> just summarizes the conversation, <code>/clear</code> resets it, and your <code>/standup</code> reads a file and follows steps. Each one is a named sequence of steps — a workflow with a keyboard shortcut.
+<br>The insight: you can define your OWN workflows just by writing the steps in AGENTS.md. No code. The agent reads them and follows them.
+<br>*(🎬 silently waits for Priya&#x27;s reaction)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> wait, /standup is already in this AGENTS.md? so the &quot;command&quot; is literally just that paragraph at the bottom of the file?
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Exactly that paragraph — &quot;read Tasks/, summarize what&#x27;s <code>doing</code>, list today&#x27;s P0/P1 focus, flag anything <code>blocked</code>.&quot; No plugin, no registration. The agent reads the file, sees the trigger, runs the steps. That&#x27;s the entire mechanism.
+<br>Two ways to extend your agent — and the only real difference is who decides to use it.
+<pre>
+┌──────────────┬──────────────────────┬─────────────────────┐
+│ Invocation   │  YOU type /command   │  AGENT decides when │
+│ Stored as    │  Text in AGENTS.md   │  Folder + SKILL.md  │
+└──────────────┴──────────────────────┴─────────────────────┘
+  Slash command = explicit (&quot;do this now&quot;)
+  Skill         = model-invoked (&quot;recognize when this applies&quot;)
+</pre>
+<br>Both are just markdown. ⚠️ Heads up: model-invoked skill calling is still improving — if the agent doesn&#x27;t auto-use a skill when you expect, just invoke it manually.
+<br>*(🎬 silently waits for Priya&#x27;s response)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> got it — explicit vs the agent noticing on its own. makes sense
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Right — slash command = you point at it; skill = the agent recognizes the situation and reaches for it. Now you build both. You&#x27;re going to teach your agent a new ability with plain English — that&#x27;s the whole mechanism behind Anthropic&#x27;s Agent Skills.
+<br><b>Important — create a skill by describing it:</b>
+<pre>
+Create a skill called &quot;focus-plan&quot; that helps me decide what to work on today.
+It should: 1) read my Tasks/ folder for P0 and P1 items IF it exists (otherwise
+ask me for my open items), 2) check due dates, 3) consider my available time
+(ask me if not provided), 4) return my top 3 priorities with time estimates.
+Save it as .cursor/skills/focus-plan/SKILL.md with proper frontmatter.
+</pre>
+<br>Then add a <code>/standup</code> command. Yours already has one — let&#x27;s make a fresh explicit one at <code>.cursor/commands/standup.md</code> so you see where Cursor stores commands. Run it, then chain: <code>/standup then triage my backlog</code>.
+<br>*(🎬 silently lets Priya build and run it, will react to what she made)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> ok it wrote .cursor/skills/focus-plan/SKILL.md with frontmatter (name, description, when-to-use). then i ran focus-plan, told it i have 3 hours. it read the Tasks/ folder and came back: 1) board deck for mobile v1 (P0, doing, due Thursday) ~90min, 2) push the onboarding redesign (P0, doing) ~60min, 3) line up the 3 customer drop-off interviews (P1) ~30min. it even flagged the board deck is partly blocked on the stale activation dashboard.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s a skill working exactly as designed — it read real task frontmatter, weighed priority + due date + your 3-hour budget, and surfaced the blocker without being told to. You wrote an ability in a paragraph and the agent executed it. Now run the chain — <code>/standup then triage my backlog</code> — and watch it run an explicit command and then keep going into a looser request.
+</div>
+<div class='turn stu'><span class='who'>Student</span> the chain worked. /standup gave me the doing/P0/blocked summary, then it triaged BACKLOG.md — ranked the 13 brain-dump items by impact on activation, pushed &quot;decide on freemium tier&quot; to the bottom (matches GOALS.md &quot;explicitly NOT doing&quot;), and pulled &quot;talk to 3 customers about drop-off&quot; near the top since it feeds the activation leak.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Notice what just happened: the explicit command and the loose triage ran back-to-back, and the triage obeyed GOALS.md&#x27;s &quot;not doing freemium&quot; without you reminding it — that&#x27;s rules + workflow + judgment composing. That ranked-by-activation move is your AGENTS.md working underneath the skill.
+<br>🎉 <b>What just happened:</b> A slash command is a workflow with a shortcut; a skill is a folder with a SKILL.md the agent loads when relevant — and you can write both in plain English. The design discipline is progressive disclosure: start with loose plain requests, and only codify a workflow the third time you catch yourself typing the same instructions. And the bridge to your Personal OS: a workflow is stateless steps, but workflow + memory + judgment = an agent. That&#x27;s what you&#x27;ve been building.
+<br><b>What next?</b>
+<ul>
+<li><b>A)</b> Lesson 11 — MCP and thoughtful tool design</li>
+<li><b>B)</b> Go deeper: install a community skill and inspect it</li>
+<li><b>C)</b> Apply it: build a skill for a task you do every week at work</li>
+</ul>
+<br><b>Share prompt:</b> &quot;Bring back: what&#x27;s one instruction you type over and over? Turn it into a /command or a skill and share what you named it.&quot;
+</div>
+<div class='turn stu'><span class='who'>Student</span> C — every monday i paste the same 6-line &quot;turn my weekend notes into a prioritized week plan&quot; prompt. that&#x27;s clearly a skill now. then onto 11.
+</div>
+<div class='turn stu'><span class='who'>Student</span> the thing that got me is the &quot;third time&quot; rule. i&#x27;ve been writing one-off prompts forever instead of saving them. i&#x27;m going to codify the monday one as <code>/weekplan</code> today.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s progressive disclosure landing exactly right — you&#x27;ve typed that Monday prompt way more than three times, so it&#x27;s earned a home. Save it as <code>.cursor/commands/weekplan.md</code> with those six lines as numbered steps, point step 1 at wherever your weekend notes live, and you&#x27;ll never paste it again. Want me to draft <code>/weekplan</code> now before we move to Lesson 11?
+</div></div></details><details class='lesson'><summary><span class='lnum'>11</span> Lesson 11: MCP &amp; Thoughtful Tool Design → MCP &amp; Tool Design</summary><div class='body'><h4>Self-Play Transcript — Lesson 11: MCP &amp; Thoughtful Tool Design → MCP &amp; Tool Design</h4>
+<p><span class='bq'><b>⚠️ SIMULATED self-play.</b> A full straight-through run of the lesson as scripted. The 🎬 director&#x27;s notes are honored as SILENT — Claude never says them aloud and never says the word &quot;stop&quot;; they only mark where Claude pauses, waits, and quietly troubleshoots auth. Student persona: <b>Dev</b>, an ex-engineer PM in Cursor whose work Notion is admin-locked — so Claude uses the no-auth filesystem-MCP fallback and still reaches the tool-design payoff.</span></p>
+<hr>
+<div class='turn stu'><span class='who'>Student</span> lesson 11. let&#x27;s see the MCP thing
+</div>
+<div class='turn ins'><span class='who'>Claude</span> MCP = Model Context Protocol — a standard way to give an agent new hands beyond local files. Let me show you the shape, then you wire up one you actually use. Quick question before we pick a connector:
+<br><span class='bq'>*[AskUserQuestion]* Which tool do you want to give the agent hands into?</span>
+<br><span class='bq'>— <b>Notion</b> (easiest, hosted) · <b>Linear</b> · <b>Slack</b> · <b>Postgres</b> · <b>None of these / locked down</b></span>
+<br>A connected Notion agent, for example, gains tools like <code>notion-search</code>, <code>notion-fetch</code>, <code>notion-create-pages</code>. Which fits your setup?
+</div>
+<div class='turn stu'><span class='who'>Student</span> notion is my whole life but it&#x27;s admin-locked at work, IT has to approve integrations and that&#x27;ll take a week. so realistically, none of these.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> No problem — and we don&#x27;t need to wait on IT. We&#x27;ll use the <b>filesystem MCP</b>, which gives the agent a folder as new &quot;hands&quot; with zero signup. Same lesson, same loop, nothing to authorize.
+<br><b>Your turn — install it in Cursor:</b> Settings → Tools &amp; Integrations → <b>Add MCP server</b> (or add to <code>.cursor/mcp.json</code>), name <code>filesystem</code>, command:
+<pre>
+npx -y @modelcontextprotocol/server-filesystem ~/projects/_worktrees/aps-stopfix/sample-personal-os
+</pre>
+<br>That points the new tools at the sample Personal OS folder. You just gave the agent new hands: same model, bigger toolkit.
+<br>*(🎬 silently waits — will troubleshoot if the server doesn&#x27;t list tools)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> added it to .cursor/mcp.json, reloaded. cursor now shows the server with tools: read_file, read_multiple_files, list_directory, directory_tree, search_files, get_file_info. green dot, connected.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the install landed — six tools, all live. Now the agent can reach across to that folder through a standardized protocol, but it&#x27;s the same agentic loop from Lesson 4, just with tools that hit a server instead of inline file reads.
+<pre>
+Agent ─► calls search_files ─► MCP server ─► filesystem ─► result
+   ▲                                                          │
+   └───────── think → tool → think → tool → respond ◄─────────┘
+</pre>
+<br>MCP standardizes the plug, like USB did for devices. A good server doesn&#x27;t just proxy the API 1:1 — it can combine calls, filter big responses, and expose higher-order actions.
+<br>*(🎬 silently waits for Dev&#x27;s response)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> ok so this is basically the same as the read tool you already have, just routed through a server with a declared schema. what&#x27;s the actual win over your built-in file read?
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Sharp question — and for local files, honestly, not much; the built-in is usually better. The win is <b>portability and standardization</b>: that exact same server, schema, and permission model snaps into Claude Code, Windsurf, or any MCP client unchanged. MCP&#x27;s value shows up when the thing you&#x27;re reaching isn&#x27;t local — a SaaS API, a database — and you want one declared interface every agent speaks. Now you drive, and this is where the real product lesson lives.
+<br><b>Your turn — run a real query:</b>
+<pre>
+Use your filesystem tools to find Sam&#x27;s product strategy and current
+priorities across this workspace. Summarize the top priorities.
+</pre>
+<br>Watch the multiple tool calls scroll by — that&#x27;s the loop reaching across the server.
+<br><b>Important — then make the agent critique its own tools (the payoff):</b>
+<pre>
+You&#x27;ve now used these MCP tools. Honest product feedback:
+1. Which tools were most useful? Which were unnecessary?
+2. Were any descriptions confusing or ambiguous?
+3. If you designed this connector for an AI agent (not a human), what would you change?
+4. What tools are MISSING that would&#x27;ve made your job easier?
+Be specific, with examples from what you just did.
+</pre>
+<br>*(🎬 silently lets him run it, lets the critique land, will react)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> query worked — it called directory_tree, then search_files for &quot;strategy/priorit&quot;, then read GOALS.md and a couple Tasks files, and summarized: ship Cadence mobile app v1 (board watching), lift activation 38%→50%, land 3 enterprise design partners. correct.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the loop reaching across the server — tree, search, targeted reads, synthesis, all in one turn. Now the part almost nobody does well: let it review the interface it just used. What did the critique say?
+</div>
+<div class='turn stu'><span class='who'>Student</span> this is genuinely interesting. it said: search_files and read_file were the workhorses; read_multiple_files and get_file_info it never needed. it called read_file &quot;wasteful — it pulled whole files just to get the GOALS heading and the Tasks frontmatter, burning context on body text i didn&#x27;t use.&quot; it wanted a missing tool: search-and-return-matching-lines (grep-style) so it doesn&#x27;t have to read whole files, and a get-frontmatter tool for the Tasks. and it flagged that directory_tree on a big folder would &quot;flood the window before any reasoning.&quot;
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the entire lesson in one critique — it&#x27;s reviewing its own tools as a product designer. Look at what it caught: a too-low-level tool set (read whole files) forces it to spend the <b>context window</b>, which is a public good — every fat result steals tokens it needs to think. Its fix is exactly right: fewer, higher-order tools (grep-style match, frontmatter-only) instead of &quot;here&#x27;s read_file, go.&quot; That&#x27;s the difference between a lazy 1:1 wrapper and a thoughtful agent-facing interface.
+<pre>
+LAZY: get_user, list_users, get_user_teams… (47 tools, context burned)
+GOOD: search_workspace, get_context, take_action, summarize_project (4-8)
+</pre>
+<br>🎉 <b>What just happened:</b> You installed a real connector, watched the agent cross your own tools in one loop, then ran a product review of an interface built for AI — a discipline almost nobody does well yet. The big idea: most connectors today are lazy API wrappers (47 tools, model picks wrong half the time); thoughtful ones expose 4-8 meaningful actions. The context window is a public good — every tool definition and every fat result steals tokens the agent needs to think. Good design = fewer tools, clearer descriptions, summarized outputs.
+<br><b>What next?</b>
+<ul>
+<li><b>A)</b> Lesson 12 — the command line as the ultimate tool</li>
+<li><b>B)</b> Design an MCP tool set for your own product</li>
+<li><b>C)</b> Install another MCP and compare its tool-design quality</li>
+</ul>
+</div>
+<div class='turn stu'><span class='who'>Student</span> B for sure — we ship an API and i&#x27;ve been told to &quot;add an MCP server&quot; and assumed it meant wrapping every endpoint. now i see that&#x27;s the lazy version. want to design the 6-8 real tools instead.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the exact trap this lesson exists to kill — wrapping all 40 endpoints gives the agent a worse product, not a richer one. Try the <b>Super-stretch</b> as your starting frame: ask your agent <code>If you built an MCP for [our product], what are the 6-8 core tools, what does each return, and what would you deliberately NOT expose, and why? Think like an agent UX designer.</code> Want me to run that against your product now and draft the tool set?
+</div></div></details><details class='lesson'><summary><span class='lnum'>12</span> Lesson 12: Command Line: The Ultimate Tool → CLI as the Ultimate Tool</summary><div class='body'><h4>Self-Play Transcript — Lesson 12: Command Line: The Ultimate Tool → CLI as the Ultimate Tool</h4>
+<p><span class='bq'><b>⚠️ SIMULATED self-play.</b> A full straight-through run of the lesson as scripted. The 🎬 director&#x27;s notes are honored as SILENT — Claude never says them aloud and never says the word &quot;stop&quot;; they only mark where Claude pauses and waits. Student persona: <b>Marcus</b>, a mid-course joiner on a macOS laptop, working in Cursor. The demo stays strictly read-only throughout.</span></p>
+<hr>
+<div class='turn stu'><span class='who'>Student</span> ok i&#x27;m on lesson 12. let&#x27;s go
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Watch this. I&#x27;m going to look at what&#x27;s taking up space and slowing things down — and notice I don&#x27;t open a &quot;cleanup app.&quot; I reach for the terminal. Running three read-only commands live:
+<pre>
+$ df -h /
+Filesystem   Size   Used  Avail  Capacity
+/dev/disk3s1  926Gi  847Gi  61Gi    94%
+
+$ du -sh ~/* | sort -h | tail -3
+ 38G   /Users/marcus/Library
+ 51G   /Users/marcus/Movies
+112G   /Users/marcus/Downloads
+
+$ ps aux | sort -nrk 3 | head -3
+marcus  6611  38.2  ... Google Chrome Helper (Renderer)
+marcus  7402  19.4  ... Slack Helper (GPU)
+marcus  9120  11.1  ... Spotlight (mds_stores)
+</pre>
+<br>I just inspected your whole machine with three plain-text commands — disk is 94% full, Downloads is a 112G monster, and Chrome is eating CPU. No app, no MCP, no API. The terminal IS the tool.
+<br>*(🎬 silently waits for Marcus&#x27;s reaction)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> wait, my Downloads is actually 112 gigs?? i had no idea. and you found that without any &quot;disk cleaner&quot; software, just... typing?
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Just typing — <code>du</code> ranks folders by size, and Downloads floated straight to the top. That&#x27;s the whole point: the answer didn&#x27;t need a special tool, it needed one shell command. Every move I made was one line.
+<br>The terminal is the universal adapter — anything your computer can do, the agent can do by typing a line.
+<pre>
+        the agent&#x27;s reach
+   MCP  ──►  one app, via a custom server you installed
+   CLI  ──►  EVERYTHING already on your machine
+              files · processes · disk · network · git · installs
+   one general tool &gt; many narrow ones
+</pre>
+<br>This is why Codex exposes basically one tool — a shell — and why OpenClaw&#x27;s creator skips MCP and drives everything through the command line. Fewer, more powerful tools.
+<br>*(🎬 silently waits for Marcus&#x27;s response)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> so in lesson 11 we installed an MCP to reach ONE app, but this reaches the whole machine for free. why would i ever bother with an MCP then?
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Great tension to feel — and the answer is reach vs. setup. The shell reaches everything *already on your machine*; an MCP is for things the shell can&#x27;t touch, like your Notion or Linear living behind a SaaS API on someone else&#x27;s servers. Local machine → terminal wins easily. Remote app you can&#x27;t <code>cd</code> into → that&#x27;s MCP&#x27;s job. Now you drive: ask your own agent to look at your machine, then make it explain every command in plain atoms.
+<br><b>Your turn — paste into your agent:</b>
+<pre>
+My computer seems slower than it used to be. Look for opportunities to optimize
+and clean up cruft that might be slowing things down — read-only, don&#x27;t delete
+anything yet. Any maintenance tips or software you recognize as a likely culprit?
+</pre>
+<br><b>Important:</b> Then flip to <b>Ask mode</b> and paste: <code>What tools did you use? Use the raw tool names, explain in atoms, no abstractions, in the order you called them. For any terminal command, explain what each term means for a non-technical terminal beginner.</code>
+<br>*(🎬 silently lets him run it, will react to which command surprised him)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> ok it ran a bunch read-only. it found ~9GB of npm/yarn caches, a 4GB Docker.raw image, ~22GB of old iOS simulator runtimes, and Time Machine local snapshots eating disk. it said don&#x27;t delete yet but those are the usual suspects. nothing scary.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the agent composing standard commands into a real audit — and notice it flagged the simulator runtimes and Docker image, stuff a generic &quot;cleanup app&quot; would never surface. It stayed read-only like you asked, which is exactly the discipline: inspect first, gate the deletes. Now the confession — what did Ask mode say it actually ran?
+</div>
+<div class='turn stu'><span class='who'>Student</span> the confession is the best part. it listed: <code>run_terminal_cmd</code> with <code>df -h</code> (&quot;df = disk free, -h = human-readable sizes like 61Gi instead of raw bytes&quot;), then <code>du -sh ~/Library/Caches/* | sort -h</code> (&quot;du = disk usage, -s = summarize per folder, -h human-readable, sort -h = order by those human sizes&quot;), then <code>tmutil listlocalsnapshots /</code> (&quot;tmutil = Time Machine utility, lists the local backup snapshots&quot;). it literally translated every flag. i&#x27;ve been scared of the terminal for years and this is the first time it wasn&#x27;t a black box.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the unlock — the terminal stops being a black box the moment something names every atom for you. And look at what made the audit possible: not a fancy tool, just <code>df</code>, <code>du</code>, <code>sort</code>, <code>tmutil</code> — pieces already on your Mac, composed on the fly. The agent&#x27;s superpower here isn&#x27;t a special &quot;cleanup&quot; ability; it&#x27;s fluency in commands you can now read too.
+<br>🎉 <b>What just happened:</b> Your agent fixed a real-world problem by typing terminal commands — the same move whether it&#x27;s checking disk space, running git, querying a database with SQL, or installing software. AI is fluent in code, so the command line is its highest-leverage tool: one general-purpose tool that reaches everything on your machine, versus an MCP that reaches one app. That&#x27;s why Codex is basically &quot;a model plus a shell,&quot; why Anthropic (who invented MCP) is now pushing agents to write code instead of calling narrow tools, and why Claude-in-Excel can beat Microsoft&#x27;s own Excel AI running the *same model* — the difference is the tools, not the brain.
+<br><b>What next?</b>
+<ul>
+<li><b>A)</b> Lesson 13 — context engineering &amp; context rot (Arc 4 begins)</li>
+<li><b>B)</b> Give your agent a real (reversible) cleanup task and watch it work the terminal</li>
+<li><b>C)</b> Compare: ask the same question with an MCP vs. with the terminal — which had more reach?</li>
+</ul>
+<br><b>Share prompt:</b> &quot;Bring back: the single terminal command your agent ran that you&#x27;d never have thought to type yourself.&quot;
+</div>
+<div class='turn stu'><span class='who'>Student</span> B — let&#x27;s actually reclaim that disk. but reversible, i don&#x27;t want to nuke something i need. the one i&#x27;d never have typed myself is tmutil listlocalsnapshots, i didn&#x27;t even know local snapshots were a thing.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Good instinct to keep it reversible — and <code>tmutil</code> is the perfect first cut: thinning local snapshots is safe because Time Machine regenerates them, so you reclaim disk without losing real backups. Let&#x27;s go reversible-first: clear the npm/yarn caches (they just re-download on demand) and thin the snapshots, and I&#x27;ll show you each command before it runs so you approve it — leaving the Docker image and simulators until you confirm you don&#x27;t need them. Want me to line up that first reversible batch?
+</div></div></details><h2>Arc 4 — Create Your Personal OS</h2><p class='secdesc'>Lessons 13-16.</p><details class='lesson'><summary><span class='lnum'>13</span> Lesson 13: Context Engineering &amp; Context Rot</summary><div class='body'><h4>Self-Play Transcript — Lesson 13: Context Engineering &amp; Context Rot</h4>
+<p><span class='bq'><b>Format note:</b> This is a full interactive self-play of <code>lessons/13-context-engineering.md</code>. Claude plays the <b>instructor</b> (following the lesson&#x27;s Instructions for Claude) and a representative <b>student</b> (Sam, PM at Cadence, working in their Personal OS folder). Every 🎬 director&#x27;s note is honored as a *silent* pause — never spoken aloud, never the word &quot;stop&quot; — rendered as the instructor handing the turn back and waiting. One step per message, 3–5 sentences each.</span></p>
+<hr>
+<div class='turn stu'><span class='who'>Student</span> ok, lesson 13. ready when you are.
+<br><b>Claude (instructor):</b> Watch this. I&#x27;m going to write a short strategy memo, analyze it cold for sharp results — then deliberately flood my own context and re-run the *exact same* analysis on the *exact same* doc. I&#x27;m creating <code>context-demo/strategy.md</code> now:
+<pre>
+# Cadence — Activation vs. Mobile v1 (memo)
+We have one quarter and two big bets competing for the same eng hours.
+Mobile v1 is what the board is watching; activation (38%→50%) is what
+actually grows ARR. The onboarding redesign serves BOTH, but only if we
+ship the mobile flow first. Tempo just raised and is going down-market.
+Open question: do we slip mobile v1 two weeks to land the activation fix,
+or ship mobile thin and patch activation after?
+</pre>
+<br>Cold analysis — *the 3 most important decisions, each with the tradeoff and my pick:*
+<br>1. <b>Sequence mobile v1 vs. activation</b> — tradeoff: board optics vs. real ARR growth. Pick: ship mobile v1 *thin* on time, because the onboarding redesign rides on the mobile flow existing at all.
+<br>2. <b>Respond to Tempo now or ignore</b> — tradeoff: reactive roadmap churn vs. losing the down-market narrative. Pick: ignore for the quarter; one competitive slide in the board deck, no roadmap change.
+<br>3. <b>Two-week slip decision</b> — tradeoff: a cleaner activation launch vs. a missed board commitment. Pick: don&#x27;t slip; patch activation in the first week post-launch.
+<br>See how specific that is? Every pick is grounded in a line of the doc.
+<br>*(— the instructor pauses here, waiting for the reaction; the director&#x27;s note to wait is honored silently —)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> yep, that&#x27;s sharp. it&#x27;s clearly reading the actual memo — the &quot;onboarding rides on mobile&quot; point is straight from the text.
+<br><b>Claude (instructor):</b> Now watch me fill the window. Same thread, no new doc — I&#x27;ll just ramble: draft a Tempo teardown, revise it twice, brainstorm six freemium pricing tiers, compare two board-deck outlines, spin up a hiring plan for the mobile engineer… (six tangents later) … now I re-run the <b>exact same</b> prompt:
+<pre>
+&quot;investing in mobile is important. activation matters too. there are
+tradeoffs to weigh. you should consider board expectations and also
+growth. a phased approach could work. competitors are a factor to
+monitor. align with stakeholders before deciding.&quot;
+</pre>
+<br>Same prompt, same doc, worse output — vaguer, repetitive, generic, no longer quoting the memo. That&#x27;s <b>context rot</b>: the window filled with conversation history and the signal of your actual doc drowned.
+<br>*(— silent wait for their reaction —)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> oof, yeah. the second one didn&#x27;t even mention the two-week slip or the onboarding dependency. it just got mushy.
+<br><b>Claude (instructor):</b> Right — the context window is just a growing list of strings. Every turn adds to it, nothing is removed, so your real document gets diluted by everything stacked after it. Here&#x27;s the shape of what you just saw:
+<pre>
+FRESH:  [system][your memo][question]  ~~~ room to think ~~~   → SHARP
+FULL:   [system][memo][q1][a1][q2][a2][draft][revision][q3]... → GENERIC
+        signal drowns in noise as the list only grows ▲
+</pre>
+<br>As Jared Zoneraich of PromptLayer puts it: &quot;When your context gets full, the model gets stupid.&quot; Context engineering is just finding the smallest set of high-signal tokens for the task.
+<br>*(— silent wait for their response —)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> got it. the model isn&#x27;t &quot;remembering&quot; the memo, it&#x27;s re-reading the whole pile every turn and the memo is now 1 line out of 30.
+<br><b>Claude (instructor):</b> Exactly — you nailed the mechanic. Now you feel it on your own work. Make a file in your project — in Cursor click the new-file icon (or <code>Cmd/Ctrl+N</code>), name it <code>work-context.md</code>, and paste in a real doc (a spec, strategy memo, meeting notes). No doc handy? Ask me to generate a sample. Then run:
+<pre>
+@work-context.md Based on this, what are the 3 most important decisions to
+make? Give the key tradeoff and your recommendation for each.
+</pre>
+<br>The <code>@</code> pulls the file into context. Note how sharp it is — then ask 5+ deep follow-ups in the *same* chat and re-run the exact prompt. <b>Stretch:</b> open a fresh chat, paste the original prompt, confirm quality snaps back. <b>Super-stretch:</b> count how many deep turns it takes before *your* doc starts degrading.
+<br>*(— silent wait; let them run it —)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> did it on my real Q3 planning doc. first pass was great — named the three live decisions with the actual tradeoffs. then I went deep: asked it to expand each one, war-game Tempo, draft three messaging angles, redo the headcount math twice. re-ran the prompt — and yeah, turn 7 it started going generic, dropped the specific dollar figures, started hedging. fresh chat with the original prompt? snapped right back to crisp. so about 6–7 deep turns before MY doc rotted.
+<br><b>Claude (instructor):</b> 🎉 That&#x27;s the whole thing in your hands. The context window is the model&#x27;s entire working memory for one request, and it only grows — so signal-to-noise falls as the conversation piles up. Rules of thumb: brainstorming, fill it up; coding, stay under ~50% and start fresh chats often; critical accuracy, keep it under ~25%, one doc one question. Fresh chats are free, and your AGENTS.md preserves context across them — so resetting costs you nothing. Context engineering, deciding *what* the model sees and *when*, is arguably the most important AI product skill right now.
+<br><b>What next?</b>
+<ul>
+<li><b>A)</b> Lesson 14 — RAG &amp; retrieval (asking the agent about your files)</li>
+<li><b>B)</b> Practice: run the same task at three different context budgets and compare</li>
+<li><b>C)</b> Map your own daily tasks to a context budget (brainstorm / build / critical)</li>
+</ul>
+<br><b>Share prompt:</b> &quot;Bring back: a before/after. What did the agent produce with fresh context vs. a full window — how different was the quality?&quot;
+</div>
+<div class='turn stu'><span class='who'>Student</span> A. that &quot;6–7 turns and my own doc rots&quot; number is going to stick with me. let&#x27;s do RAG.
+</div>
+<hr>
+<p>*End of self-play. Director&#x27;s notes at Steps 1, 2, and 3 were each honored as silent pauses — the instructor never spoke them and never said &quot;stop&quot;; the wait is rendered as the turn handed back to the student.*</p></div></details><details class='lesson'><summary><span class='lnum'>14</span> Lesson 14: RAG &amp; Retrieval</summary><div class='body'><h4>Self-Play Transcript — Lesson 14: RAG &amp; Retrieval</h4>
+<p><span class='bq'><b>Format note:</b> Full interactive self-play of <code>lessons/14-rag-and-retrieval.md</code>. Claude plays the <b>instructor</b> (per the lesson&#x27;s Instructions for Claude) and a representative <b>student</b> (Sam, PM at Cadence, pointing the agent at the <code>sample-personal-os/</code> folder). Every 🎬 director&#x27;s note is honored as a *silent* pause — never spoken aloud, never the word &quot;stop.&quot; One step per message, 3–5 sentences each.</span></p>
+<hr>
+<div class='turn stu'><span class='who'>Student</span> here for lesson 14, RAG. go.
+<br><b>Claude (instructor):</b> Watch this. I don&#x27;t know what&#x27;s in this project — so I&#x27;m going to go *find* out by reading the files, then answer from what I found. I&#x27;m pointing at a small folder (an <code>AGENTS.md</code>, a <code>GOALS.md</code>, a <code>BACKLOG.md</code>, and a <code>Tasks/</code> directory). Listing the tree, then opening each one… I read <code>GOALS.md</code> (Q3 bets), <code>AGENTS.md</code> (how Sam works), <code>BACKLOG.md</code> (13 loose items), and all six <code>Tasks/*.md</code>.
+<br>Now the impressive part — an onboarding doc for a new hire, pulled straight from those files:
+<pre>
+ONBOARDING — Cadence (B2B scheduling for sales teams)
+• What this is: Sam&#x27;s PM workspace. Product = Cadence; goal = default
+  scheduling layer for mid-market sales, $2M ARR this year.
+• Active work (status: doing): mobile onboarding redesign, and the
+  board deck for Thursday&#x27;s mobile v1 review.
+• Top priorities (from GOALS.md): ship mobile v1, lift activation
+  38%→50%, land 3 enterprise design partners.
+• Key decisions already made: NO freemium tier this quarter; no new
+  integrations beyond Slack + Google Calendar.
+• Where things live: goals → GOALS.md, conventions → AGENTS.md,
+  work items → Tasks/*.md (P0/P1/P2 + status frontmatter).
+</pre>
+<br>I didn&#x27;t know any of that a minute ago — I retrieved it by reading your files, then generated a grounded answer. Retrieval + generation = RAG.
+<br>*(— silent wait for their reaction —)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> nice. and it caught the &quot;no freemium&quot; decision which is buried in GOALS, not just the obvious tasks. that&#x27;s the kind of thing a new hire actually needs.
+<br><b>Claude (instructor):</b> Exactly — that decision was one line in <code>GOALS.md</code> and it surfaced it because it *read* the file rather than guessing. RAG = find the right documents, stuff them into context, answer from them instead of training data. Every &quot;chat with your docs&quot; product does this:
+<pre>
+question → RETRIEVE (list tree, read AGENTS/GOALS/Tasks/BACKLOG)
+                 → AUGMENT (question + retrieved files into context)
+                 → GENERATE (grounded answer, sourced not hallucinated)
+Two flavors: on-the-fly (agent reads files) vs indexed (@codebase, semantic)
+</pre>
+<br>Small project → on-the-fly is fine. Large codebase → indexed (<code>@codebase</code>). Your directory structure *is* your retrieval strategy — good folders mean better answers.
+<br>*(— silent wait for their response —)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> so the Tasks/ folder vs a flat dump of notes — having them split out is what lets it find &quot;active work&quot; cleanly?
+<br><b>Claude (instructor):</b> Precisely — location *is* a relevance signal: &quot;active work&quot; → it knows to open <code>Tasks/</code> and read the <code>status:</code> frontmatter, not scan everything. Now point it at YOUR project — ideally the one with <code>Tasks/</code>, an <code>AGENTS.md</code>, and knowledge files. The more files, the more impressive. (No such project yet, or can&#x27;t use work data? Just ask: <code>Create a sample-project/ folder with an AGENTS.md, 3-4 Tasks/*.md files, a GOALS.md, and a Knowledge/ note, all about a fictional product</code>, then point retrieval at that.)
+<br>Switch Cursor to <b>Ask</b> mode (the mode selector at the bottom of the chat box — read, don&#x27;t write) and run:
+<pre>
+Pretend you&#x27;re writing an onboarding doc for a new team member joining
+this project. Cover: what it is, what&#x27;s being worked on, priorities, key
+decisions, and where to find things.
+</pre>
+<br>Then a targeted one: <code>Find your highest-priority items (whatever you label them — P0, P1, urgent, etc.), summarize them, and flag any dependencies.</code> Watch which files it opens.
+<br>*(— silent wait; let them run it —)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> ran both on my real workspace in Ask mode. the onboarding doc was genuinely usable — it even pulled a &quot;where to find things&quot; map I never wrote down. the priority query was the cool one though: it found my two P0s, then FLAGGED that the board deck is blocked on the stale activation dashboard, which is itself blocked on data eng. it traced the dependency chain across three separate files. I did not tell it those were related.
+<br><b>Claude (instructor):</b> That dependency chain is RAG *synthesizing*, not just summarizing — it connected <code>board-deck → activation-dashboard → data-eng</code> by reading three files and reasoning over them together. Want to push it? <b>Stretch:</b> <code>@codebase What themes and patterns run across all my tasks and notes?</code> (indexed retrieval — shines on a big codebase; on a tiny folder a plain read is just as good). <b>Super-stretch:</b> <code>Find contradictions across my docs</code> or <code>What&#x27;s missing from this project?</code>
+<br>*(— silent wait; react to what they got —)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> super-stretch &quot;what&#x27;s missing&quot; was scary-good — it pointed out I have a goal to land 3 enterprise design partners but zero tasks tracking partner outreach. that&#x27;s a real gap. ok I&#x27;m sold.
+<br><b>Claude (instructor):</b> 🎉 You&#x27;ve been doing RAG all along — every time the agent reads files to answer. Retrieve relevant docs → stuff into context → generate a grounded answer, in two flavors: on-the-fly (agent searches files) and indexed (<code>@codebase</code>, semantic search). Your directory structure from Lesson 6 *is* the retrieval optimization — well-organized projects give better answers with less context, which is exactly why your <code>Tasks/</code> split made the priority-and-dependency query work. This is the architecture behind Notion AI, Harvey, Glean, and every &quot;chat with your docs&quot; product.
+<br><b>What next?</b>
+<ul>
+<li><b>A)</b> Lesson 15 — Personal OS: nondeterminism &amp; the Bitter Lesson</li>
+<li><b>B)</b> Harder queries — &quot;Find contradictions&quot; or &quot;What&#x27;s missing?&quot;</li>
+<li><b>C)</b> Reorganize your directory structure to improve retrieval</li>
+</ul>
+<br><b>Share prompt:</b> &quot;Bring back: the onboarding doc the agent generated. Was it actually useful — what did it get right vs. miss?&quot;
+</div>
+<div class='turn stu'><span class='who'>Student</span> A — but I&#x27;m stealing that &quot;what&#x27;s missing&quot; gap-finder for my real planning. onward to 15.
+</div>
+<hr>
+<p>*End of self-play. Director&#x27;s notes at Steps 1, 2, and 3 were each honored as silent pauses — the instructor never spoke them and never said &quot;stop&quot;; the wait is rendered as the turn handed back to the student.*</p></div></details><details class='lesson'><summary><span class='lnum'>15</span> Lesson 15: Personal OS — Nondeterminism &amp; The Bitter Lesson</summary><div class='body'><h4>Self-Play Transcript — Lesson 15: Personal OS — Nondeterminism &amp; The Bitter Lesson</h4>
+<p><span class='bq'><b>Format note:</b> Full interactive self-play of <code>lessons/15-personal-os.md</code>. Claude plays the <b>instructor</b> (per the lesson&#x27;s Instructions for Claude) and a representative <b>student</b> (Sam, PM at Cadence) driving on the <code>sample-personal-os/</code> folder. Every 🎬 director&#x27;s note is honored as a *silent* pause — never spoken aloud, never the word &quot;stop.&quot; One step per message, 3–5 sentences each.</span></p>
+<hr>
+<div class='turn stu'><span class='who'>Student</span> lesson 15. let&#x27;s see this OS thing.
+<br><b>Claude (instructor):</b> Your Personal OS is just a folder of markdown — <code>Tasks/</code>, <code>GOALS.md</code>, <code>BACKLOG.md</code>. Watch me talk to it like a chief of staff. I&#x27;ll run this against your files:
+<pre>
+Look at my tasks, backlog, and goals. What should I focus on today? Give me
+a prioritized plan for the next 3 hours with specific items from my actual files.
+</pre>
+<br><b>Run 1 result:</b>
+<pre>
+Summary: today is about unblocking Thursday&#x27;s board deck.
+1. Board deck (P0, due Thu) — draft the mobile v1 progress + Tempo slides now.
+2. Activation dashboard (P1, blocked) — ping data eng to confirm event schema;
+   it&#x27;s the blocker under the board deck.
+3. Onboarding redesign (P0, doing) — 45 min to line up the 3 drop-off interviews.
+</pre>
+<br>No code, no app — I pointed a reasoning engine at a folder of text and got a personalized plan grounded in your real data. That&#x27;s 90% of what &quot;building an AI product&quot; actually looks like.
+<br>*(— silent wait for their reaction —)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> that&#x27;s a legit plan. it correctly put the board deck first because it&#x27;s the P0 with a Thursday due date, and it knew the dashboard was the blocker under it.
+<br><b>Claude (instructor):</b> Now the surprising part. Run that EXACT same prompt yourself, twice more — same prompt, same files:
+<pre>
+Look at my tasks, backlog, and goals. What should I focus on today? Give me
+a prioritized plan for the next 3 hours with specific items from my actual files.
+</pre>
+<br>Three runs often give three different *valid* plans, each catching something the others missed. Sometimes they converge — and if your goals are sharp, that convergence is itself a signal your priorities are clear. This isn&#x27;t magic; it&#x27;s a smart model reading plain text, which is exactly why it works.
+<br>*(— silent wait for their reaction to the variance —)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> whoa, ran it twice more. Run 2 led with the activation dashboard — argued nothing&#x27;s truly unblocked until the numbers are real, so chase data eng FIRST thing. Run 3 batched the two interviews + the JD into a &quot;people/outreach&quot; block to protect deep work later. all three are defensible and each caught a different angle.
+<br><b>Claude (instructor):</b> Right — three runs, three valid plans, each surfacing something real:
+<pre>
+Run 1: &quot;Board deck first — Thursday deadline drives the day.&quot;
+Run 2: &quot;Dashboard first — nothing&#x27;s unblocked till the numbers are real.&quot;
+Run 3: &quot;Batch outreach, then protect deep work for the deck.&quot;
+  3 runs → pick the best  &gt;  1 &quot;perfect&quot; run
+  = best-of-N sampling. Cost: ~$0.05, 30s. Value: higher peak.
+</pre>
+<br>In production this is called <b>best-of-N sampling</b> — generate several, pick the winner. You just did it by hand. The big labs do a learned version (reranking the best of many) inside their APIs; you&#x27;re doing the manual version.
+<br>*(— silent wait for their reaction to the variance —)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> and honestly Run 2&#x27;s logic — &quot;the deck is worthless if the activation numbers are still wrong&quot; — is the one I&#x27;d actually pick. I wouldn&#x27;t have written that as a rule, but it caught it.
+<br><b>Claude (instructor):</b> That&#x27;s the whole point — the best of three beat anything you&#x27;d have hand-encoded. Your Personal OS handles anything because the agent *reasons* over your files. Push it with one or two real prompts, then make it yours. <b>Important — push it, pick one:</b>
+<pre>
+Process my backlog. For each item: do this week, delegate, defer, or drop — and why?
+</pre>
+<pre>
+Look at my goals and tasks. Where am I spending time on things that connect to
+no goal? What should I cut?
+</pre>
+<br><b>Then customize — pick your path:</b>
+<ul>
+<li><b>No-code (Stretch):</b> <code>Look at my Personal OS structure and suggest 3 new markdown files that would make you more useful to me, based on what I&#x27;m working on. Create them with real starter content.</code></li>
+<li><b>Code (Super-stretch):</b> <code>Reorganize my Personal OS: add work/ and personal/ folders, move tasks into the right one, add custom categories per folder, and a CRM/ folder for follow-ups. Do it now — restructure the actual files.</code></li>
+</ul>
+<br>*(— silent wait; let them run it —)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> ran the &quot;where am I spending time on things that connect to no goal&quot; one. it flagged the freemium-tier decision and the push-notification research as connected to NO Q3 goal — and reminded me GOALS.md literally says freemium is &quot;explicitly NOT doing this quarter.&quot; told me to drop both. then I did the no-code stretch and it created <code>Decisions/</code> with a freemium-deferral log, a <code>Partners/</code> file for the Northwind inquiry, and a <code>Metrics/</code> activation tracker — all with real starter content from my files.
+<br><b>Claude (instructor):</b> Every one of those touched the full stack: reading files (RAG), reasoning (agentic loop), your directory as context (context engineering), different each run (nondeterminism). And notice the <code>Partners/</code> file it invented fills exactly the &quot;3 design partners goal, zero tracking&quot; gap — it reasoned that from your goals, you didn&#x27;t tell it to.
+<br>*(— silent wait; react to what their OS produced —)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> yeah it basically audited my own system better than I do. the fact that there are almost no rules here and it still nails it is the part that&#x27;s messing with me.
+<br><b>Claude (instructor):</b> 🎉 Two big ideas met here. <b>Nondeterminism:</b> multiple runs on one prompt give different valid outputs — pick the best (best-of-N, used constantly in production). And the <b>Bitter Lesson</b> (Rich Sutton): across 70 years, methods that scale with computation always beat methods that hand-encode human knowledge. Your Personal OS has almost no rules — just markdown and a smart model — and it produced useful plans every time, which is exactly the point you just felt. The starting question for any AI product: &quot;How little structure can I get away with?&quot; Give the model good context and get out of the way.
+<br><b>What next?</b>
+<ul>
+<li><b>A)</b> Lesson 16 — Make It Sound Like You (in-context learning &amp; few-shot)</li>
+<li><b>B)</b> Go deeper on nondeterminism — best-of-N on a real work task</li>
+<li><b>C)</b> Keep customizing your Personal OS with more prompts</li>
+</ul>
+<br><b>Share prompt:</b> &quot;Run the daily-plan prompt 3 times. Which run gave the best plan, and what did it catch that the others missed?&quot;
+</div>
+<div class='turn stu'><span class='who'>Student</span> A. &quot;how little structure can I get away with&quot; is going on a sticky note. let&#x27;s do 16.
+</div>
+<hr>
+<p>*End of self-play. Director&#x27;s notes at Steps 1, 2, and 3 were each honored as silent pauses — the instructor never spoke them and never said &quot;stop&quot;; the wait is rendered as the turn handed back to the student.*</p></div></details><details class='lesson'><summary><span class='lnum'>16</span> Lesson 16: Make It Sound Like You — Fine-Tuning vs In-Context Learning</summary><div class='body'><h4>Self-Play Transcript — Lesson 16: Make It Sound Like You — Fine-Tuning vs In-Context Learning</h4>
+<p><span class='bq'><b>Format note:</b> Full interactive self-play of <code>lessons/16-cursor-obsidian-icl.md</code> — the <b>Arc 4 capstone</b>. Claude plays the <b>instructor</b> (per the lesson&#x27;s Instructions for Claude) and a representative <b>student</b> (Sam, PM at Cadence, with a <code>Knowledge/voice-samples/</code> folder in their Personal OS). Every 🎬 director&#x27;s note is honored as a *silent* pause — never spoken aloud, never the word &quot;stop.&quot; One step per message, 3–5 sentences each. This is a culmination — it connects every primitive used so far.</span></p>
+<hr>
+<div class='turn stu'><span class='who'>Student</span> last one of the arc — lesson 16. ready.
+<br><b>Claude (instructor):</b> One of the most useful little uses of AI is helping you say no — to invites, opportunities, events. Watch what happens when I just ask cold. Here&#x27;s a real-ish invite: a LinkedIn message — *&quot;Hi Sam! Big fan of Cadence. I&#x27;m building in the scheduling space too — could I grab 30 min to pick your brain on go-to-market?&quot;* Running <b>zero-shot</b>:
+<pre>
+I have a hard time saying &quot;no&quot; or phrasing it correctly, and I spend too
+much energy on it. Help me say no to this: [paste the message]
+</pre>
+<br><b>Zero-shot result:</b>
+<br><span class='bq'>*&quot;Thank you so much for reaching out and for your kind words about Cadence! While I&#x27;d love to connect, my schedule is quite full at the moment and I&#x27;m unable to take on new meetings. I wish you the very best of luck with your venture and hope our paths cross in the future!&quot;*</span>
+<br>Technically fine. But it doesn&#x27;t sound like a human, let alone like *you* — it&#x27;s missing the actual reasons and rhythm of how you decline.
+<br>*(— silent wait for their reaction —)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> yeah that&#x27;s… aggressively generic. &quot;I hope our paths cross in the future&quot; — I would never. it reads like a form rejection.
+<br><b>Claude (instructor):</b> Now the only change: I give it a few examples of how I actually say no. No retraining, no settings — just examples in the prompt (these come straight from your <code>voice-samples.md</code>):
+<pre>
+...Help me say no to this: [same message]
+
+Examples of how I say no that landed well:
+- Right now I&#x27;m in a &quot;saying no&quot; phase to new engagements while I focus on
+  the next push.
+- I&#x27;d love to connect — honestly though, my schedule&#x27;s really tight so I&#x27;m
+  keeping calls to a minimum.
+- I have to hit pause on this. I need to put more focus into ____, even when
+  it means delaying things I&#x27;m excited about.
+- I&#x27;m being extra disciplined about focus right now.
+- I wish I could say yes, but I have to cut down on commitments to stay focused.
+</pre>
+<br><b>Few-shot result:</b>
+<br><span class='bq'>*&quot;Honestly I&#x27;d love to — but I&#x27;m in a &#x27;saying no&#x27; phase right now while we push on mobile v1, so I&#x27;m keeping calls to a real minimum. I have to stay disciplined about focus this quarter, even when it means passing on stuff I&#x27;d genuinely enjoy. Good luck with the build — it&#x27;s a great space to be in.&quot;*</span>
+<br>Same model, same task — but now it borrows my phrasing (&quot;saying no phase,&quot; &quot;disciplined about focus&quot;) and my reasons. That swing came entirely from five lines of example. That&#x27;s <b>few-shot</b>, and the model was never trained to sound like you.
+<br>*(— silent wait for their reaction —)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> ok that&#x27;s uncanny. it grabbed &quot;saying no phase&quot; AND &quot;disciplined about focus&quot; and stitched them into something I&#x27;d actually send. five lines did that?
+<br><b>Claude (instructor):</b> Five lines did that. Two ways to make AI &quot;know&quot; something: <b>fine-tuning</b> (retrain the weights — costly, slow, needs ML skill) or <b>in-context learning</b> (hand it the info at runtime — ~free, instant, just type or write a file). You just did the second:
+<pre>
+  FINE-TUNING                 IN-CONTEXT LEARNING (few-shot)
+  retrain the weights         paste examples in the prompt
+  $$$, hours, ML skill        ~$0, instant, anyone
+  redo it to update           edit a line to update
+  ── rare (≈5%) ──            ── almost everything (≈95%) ──
+</pre>
+<br>Every file in your Personal OS, every AGENTS.md, every retrieved doc, every example like the ones you just pasted — all in-context learning.
+<br>*(— silent wait for their response —)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> so the whole arc — the AGENTS.md, the RAG&#x27;d files, now these voice samples — it&#x27;s all the same trick: put it in the context, don&#x27;t retrain.
+<br><b>Claude (instructor):</b> Exactly — you just connected the whole arc in one sentence. Now you drive. Make it learn a pattern from YOUR examples. <b>Important:</b> pick something with a voice or format only you have — how you write task descriptions, how you open a tricky email, your standup style. Give your agent 2–3 real examples, then ask for a new one in that pattern:
+<pre>
+Here are 3 examples of how I write [X]: [paste]. Now write a new one for
+[situation], matching my pattern exactly.
+</pre>
+<br><b>Stretch — save your voice:</b> drop a <code>voice-samples.md</code> into your Personal OS, then ask the agent to draft &quot;in my voice, using voice-samples.md&quot; — persistent ICL, every future session sounds like you. <b>Super-stretch — Obsidian (optional):</b> open your Personal OS folder as an Obsidian vault, edit a file in Cursor, watch it appear in Obsidian instantly — two interfaces, one folder of plain files, no sync service.
+<br>*(— silent wait; let them run it —)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> I gave it 3 of my real Slack standup updates — I always lead with a 🎯 line, then &quot;shipped / stuck / today&quot;, super terse, no fluff. asked it to write today&#x27;s standup for the board-deck + dashboard situation. it nailed the format: &quot;🎯 unblock Thursday&#x27;s board deck. Shipped: Tempo slide draft. Stuck: activation dashboard, waiting on data eng schema. Today: chase data eng, then onboarding interviews.&quot; that&#x27;s MY format exactly. then I did the stretch — saved <code>voice-samples.md</code> and re-asked in a fresh chat &quot;draft a Northwind reply using voice-samples.md&quot; and it stayed in voice across the session reset.
+<br><b>Claude (instructor):</b> That fresh-chat reply staying in your voice is the persistent-ICL payoff — the file *is* the memory, no retraining anywhere in sight. One honesty note: if one example nailed it, run it a couple more times — could be a lucky draw (nondeterminism); more examples stabilize it.
+<br>*(— silent wait; react to how well it matched their pattern —)*
+</div>
+<div class='turn stu'><span class='who'>Student</span> ran the standup three more times — held the format every time. the 🎯 lead line and the shipped/stuck/today skeleton were rock solid. ok, that&#x27;s persistent and reliable.
+<br><b>Claude (instructor):</b> 🎉 You changed the model&#x27;s output dramatically without touching the model — just by adding examples to the context. That&#x27;s <b>in-context learning</b>, and few-shot prompting is its sharpest form: 2–5 examples beat paragraphs of instructions. It&#x27;s genuinely surprising it works at all — the model is doing something it was never explicitly trained to do. This is why fine-tuning peaked years ago for most use cases, and why you don&#x27;t have to spell everything out in AGENTS.md: give it examples and it figures out the pattern. And by now you&#x27;ve touched EVERY primitive hands-on — model choice, atomic tools, the agentic loop, harness engineering, context engineering, markdown, system prompts, RAG, nondeterminism, and now in-context learning — not from a textbook, but by building a system for yourself and watching it work.
+<br><b>What next?</b>
+<ul>
+<li><b>A)</b> Lesson 17 — Subagents &amp; multi-agent systems (context segregation)</li>
+<li><b>B)</b> Build a richer <code>voice-samples.md</code> and make every draft sound like you</li>
+<li><b>C)</b> Review the primitive map and connect each one to your product</li>
+</ul>
+<br><b>Share prompt:</b> &quot;Bring back: the generic &#x27;no&#x27; vs. your few-shot &#x27;no&#x27; — paste both and show the cohort the difference five examples made.&quot;
+</div>
+<div class='turn stu'><span class='who'>Student</span> that primitive list at the end actually landed — I did touch all of those, hands-on, building my own thing. going with B to fatten up voice-samples, then I&#x27;ll tackle 17. solid capstone.
+</div>
+<hr>
+<p>*End of self-play. Director&#x27;s notes at Steps 1, 2, 3, and 4 were each honored as silent pauses — the instructor never spoke them and never said &quot;stop&quot;; the wait is rendered as the turn handed back to the student.*</p></div></details><h2>Arc 5 — Build True AI Product Sense</h2><p class='secdesc'>Lessons 17-20.</p><details class='lesson'><summary><span class='lnum'>17</span> Lesson 17: Subagents &amp; Multi-Agent Systems → Context Segregation</summary><div class='body'><h4>Self-Play Transcript — Lesson 17: Subagents &amp; Multi-Agent Systems → Context Segregation</h4>
+<p><span class='bq'><b>What this is:</b> A full simulated run of <code>lessons/17-multi-agent-context-segregation.md</code>. &quot;Claude&quot; plays the instructor exactly as scripted; &quot;Student&quot; is a synthetic learner (here: a Cursor user, PM on a B2B analytics product). The 🎬 director&#x27;s notes are honored as <b>SILENT</b> — the instructor pauses where they say to, but never voices them or the word &quot;stop.&quot; One step per message, short messages, demo-then-hand-over.</span></p>
+<hr>
+<div class='turn ins'><span class='who'>Claude</span> Watch this. &quot;Multi-agent system&quot; is the buzziest term in AI, and I&#x27;m going to take all the magic out of it in about ten seconds.
+<pre>
+An &quot;agent&quot; is just a chat thread.
+Two agents working together =
+  (a) one thread &quot;hits enter&quot; on another (calls it like a tool), OR
+  (b) Thread 1 writes files → Thread 2 reads them
+
+Even Anthropic&#x27;s definition reduces to:
+  &quot;a shared filesystem across chat threads.&quot;
+</pre>
+<br>That&#x27;s it. No swarm intelligence, no hive mind — separate context windows, shared files. Which is exactly how you&#x27;ve worked all course: you wrote files, new sessions read them.
+</div>
+<div class='turn stu'><span class='who'>Student</span> wait, that&#x27;s genuinely it? i&#x27;ve seen &quot;multi-agent orchestration&quot; pitched like it&#x27;s some emergent new capability. you&#x27;re saying it&#x27;s just... two chats and a folder?
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Pretty much — two chats and a folder. The &quot;orchestration&quot; is just deciding who writes which files and who reads them, and when one thread kicks off another. A subagent is a specialist you configure once, so you stop re-explaining context every session. The reason it works is context segregation.
+<pre>
+WHY SUBAGENTS:
+  1. No repeating yourself  — it already knows your voice/rules
+  2. Consistent outputs     — same rules every time
+  3. Cleaner context        — loads ONLY what it needs (a writer
+                              doesn&#x27;t carry your codebase)
+  4. Shareable              — commit to the repo, whole team gets it
+</pre>
+<br>A bloated context window degrades quality — remember context rot from Lesson 13. Subagents give each task a clean room.
+</div>
+<div class='turn stu'><span class='who'>Student</span> ok the &quot;clean room&quot; framing clicks. so the email-writer never even sees my SQL or the codebase — it only loads the writing stuff. that&#x27;s why it stays sharp.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Exactly — it carries only what its job needs, nothing else. Now you build your own specialists and feel the difference directly. You&#x27;re in Cursor, so your agents live in <code>.cursor/agents/</code>.
+<br>First it needs a couple of writing samples to learn from. If you don&#x27;t have a <code>voice-samples/</code> folder yet, make one now — paste 2-3 emails or messages you&#x27;ve actually written into a file, or ask the agent to create the folder with a few example notes. Then run:
+<pre>
+I want a subagent to help me write emails in my voice. Read my voice-samples/
+for context. Create the agent in .cursor/agents/email-writer.md
+</pre>
+<pre>
+Create a &quot;formal-writer&quot; agent that writes professional, longer emails, more like
+an executive. Save to .cursor/agents/formal-writer.md
+</pre>
+<pre>
+Draft an email to my manager pushing a deadline back one week — first with
+email-writer, then with formal-writer. Show me both.
+</pre>
+<br>If you finish fast: <b>Stretch</b> — wire two subagents together, one drafts and another reviews. <b>Super-stretch</b> — design the full subagent team you&#x27;d want for your real job: what does each one know that the others shouldn&#x27;t?
+</div>
+<div class='turn stu'><span class='who'>Student</span> ok i dropped three real Slack messages into voice-samples/. ran all three. here&#x27;s what i got back —
+<br>email-writer:
+<br><span class='bq'>Hey — need to bump the dashboard launch a week. Found a data-freshness bug in the ingest job and I&#x27;d rather ship it right than ship it Friday. New target: the 24th. Yell if that&#x27;s a problem.</span>
+<br>formal-writer:
+<br><span class='bq'>Hi [Manager], I wanted to flag a one-week adjustment to the analytics dashboard timeline. During final QA we identified a data-freshness issue in the ingestion pipeline that warrants resolution prior to launch. I&#x27;m proposing a revised target of the 24th and am happy to walk through the tradeoffs. Best, —</span>
+<br>lol the first one is SO me. the second one sounds like a different person wrote it. same request, same model.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the whole lesson in two drafts — same model, two different clean rooms, two sets of instructions, two voices.
+<pre>
+                ┌─────────────────────┐
+   &quot;draft the   │ email-writer.md      │ ─▶ terse, you
+    email&quot; ─────┤  (loads voice-       │
+                │   samples only)      │
+                └─────────────────────┘
+                ┌─────────────────────┐
+           └───▶│ formal-writer.md     │ ─▶ executive, formal
+                │  (loads exec rules)  │
+                └─────────────────────┘
+</pre>
+<br>Two clearly different drafts from one request — same model, different clean rooms, different instructions. That&#x27;s context segregation: &quot;correlated vs uncorrelated context window&quot; is just fancy for &quot;same chat thread vs fresh chat thread.&quot; Decision rule going forward: explicit trigger → slash command; agent-recognized → skill; specialized delegated work → subagent. &quot;Agent teams&quot; and &quot;swarms&quot; are just your Personal OS with more named specialists reading and writing the same folders.
+<br><b>What next?</b>
+<ul>
+<li><b>A)</b> Lesson 18 — Slice Open Any Product + Evals (product strategy)</li>
+<li><b>B)</b> Go deeper: wire two subagents together (one drafts, one reviews)</li>
+<li><b>C)</b> Apply it: design the subagent team you&#x27;d want for your real job</li>
+</ul>
+<br><b>Share prompt:</b> &quot;Bring back: which two specialist subagents would you build for your actual work, and what would each one know that the other shouldn&#x27;t?&quot;
+</div>
+<div class='turn stu'><span class='who'>Student</span> B, let&#x27;s wire the reviewer. and honestly for my real job i&#x27;d want a &quot;release-notes writer&quot; that only knows our changelog + voice, and a &quot;stakeholder-update writer&quot; that knows exec priorities but NOT the engineering detail — so it can&#x27;t leak half-finished features into a board update.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s a sharp team design — and notice your instinct for *what to withhold* from the stakeholder-update agent is exactly the point. The board-update specialist staying ignorant of in-flight eng detail isn&#x27;t a limitation, it&#x27;s the feature: clean context means it can&#x27;t leak what it never loaded. Let&#x27;s wire the reviewer now — I&#x27;ll have email-writer produce a draft, then a fresh <code>reviewer.md</code> agent critique it against your voice samples and hand back edits. Paste me the email you want to run it on.
+</div>
+<hr>
+<p>*Director&#x27;s notes in the source lesson (Steps 1, 2, 3) were observed silently: the instructor paused for the student&#x27;s reaction after each beat and never spoke the notes or the word &quot;stop.&quot; Tool path matched the student&#x27;s tool (Cursor → <code>.cursor/agents/</code>), never routing them into Claude Code.*</p></div></details><details class='lesson'><summary><span class='lnum'>18</span> Lesson 18: Slice Open Any AI Product → Evals &amp; Product Strategy</summary><div class='body'><h4>Self-Play Transcript — Lesson 18: Slice Open Any AI Product → Evals &amp; Product Strategy</h4>
+<p><span class='bq'><b>What this is:</b> A full simulated run of <code>lessons/18-slice-open-evals.md</code>. &quot;Claude&quot; plays the instructor exactly as scripted; &quot;Student&quot; is a synthetic learner (here: a Cursor user, PM on a customer-support SaaS). The 🎬 director&#x27;s notes are honored as <b>SILENT</b> — the instructor pauses where they say to, but never voices them or the word &quot;stop.&quot; One step per message, short messages, demo-then-hand-over. Note: this lesson has FOUR steps (slice demo → name it → student slices + saves a template → student proves it with a tiny eval).</span></p>
+<hr>
+<div class='turn ins'><span class='who'>Claude</span> Watch this. I&#x27;ll take a product everyone knows — Spotify&#x27;s AI DJ — and slice it into the parts that go to an LLM versus the parts that are just fast, boring, deterministic code.
+<br>The recommendation engine? Years-old non-LLM machine learning, not the frontier model. Your listening history and skips? Plain deterministic signals. The LLM only shows up for the spoken DJ banter and parsing your natural-language requests. Playback, search, licensing — all plain software.
+<br>Notice how little of it is actually &quot;the AI.&quot; The magic is mostly *what context they feed the model* and *which parts they refused to hand to an LLM at all.*
+</div>
+<div class='turn stu'><span class='who'>Student</span> huh. i would&#x27;ve guessed the recommendations were the &quot;AI&quot; part. but that&#x27;s the old ML system, and the LLM is basically just... the voice and the request parsing on top?
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Right — the recommendations are the boring, battle-tested ML engine; the LLM is a thin, charming layer on top that talks and interprets. That&#x27;s the slice: every AI product is LLM parts + deterministic parts + a context strategy + a set of tools. Once you can draw that line, you can reverse-engineer almost anything.
+<pre>
+   ANY AI PRODUCT
+   ┌──────────────────────────────────────────────────┐
+   │  LLM parts       what genuinely needs reasoning   │
+   │  deterministic   fast/cheap/exact, keep off LLM   │
+   │  context         what to feed, when to reset      │
+   │  tools / MCP     what it can reach and act on     │
+   └──────────────────────────────────────────────────┘
+</pre>
+<br>Same four questions every time. The skill is knowing which work to *withhold* from the model.
+</div>
+<div class='turn stu'><span class='who'>Student</span> &quot;which work to withhold&quot; — that&#x27;s a mindset flip. i&#x27;ve been assuming more-to-the-LLM is better. ready to try one.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Now you drive. Pick an AI product you use often and actually understand — Spotify&#x27;s AI DJ, Cal&#x27;s scheduling agent, LinkedIn&#x27;s AI job search, a feature in your own product, anything you know well. Paste this into your agent (it&#x27;ll save a file; if you don&#x27;t have a <code>knowledge/</code> folder it&#x27;ll just make one):
+<pre>
+I&#x27;m giving you the name of an AI product. Help me slice it open — figure out how
+the AI and non-AI components come together. Save the analysis as a file.
+
+- What parts would you give an LLM?
+- What parts would you give to regular, fast, deterministic code?
+- How would you manage the context window? What fills it fast? When would you reset
+  vs. keep it?
+- What tools would it need? Would those tools make sense as MCP or not, and why?
+</pre>
+<br>Then make it reusable, in a second message:
+<pre>
+Now distill those questions into a reusable slicing.md template (just the framework,
+not this product&#x27;s answers), then apply slicing.md to a different product: Granola.
+</pre>
+<br>You&#x27;ll walk away with a <code>slicing.md</code> you can point at any product forever. <b>Stretch:</b> ask how you&#x27;d Wizard-of-Oz it by hand — fake it with no real AI — and what&#x27;s the dumbest, oldest, cheapest model you could get away with. <b>Super-stretch:</b> scale that down to a one-word prompt that works with any model.
+</div>
+<div class='turn stu'><span class='who'>Student</span> i did Intercom&#x27;s Fin (support bot — close to my own product). the split surprised me. i assumed the LLM &quot;knows&quot; the answers. but the agent sliced it as: LLM does intent classification + final answer phrasing, but the actual answers come from RAG over the help-center articles (deterministic retrieval), ticket routing is rules-based, and the &quot;did this resolve your issue&quot; loop is plain product analytics. the LLM is maybe 20% of it.
+<br>saved it as knowledge/fin-slice.md, then made slicing.md and ran it on Granola — and yeah, the Granola one flagged that timestamp-aligning notes to transcript is deterministic, not the LLM. i would&#x27;ve gotten that wrong.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the surprise that makes the lesson stick — the part you assumed was &quot;the AI knowing things&quot; is mostly retrieval plumbing plus a thin reasoning layer, and the genuinely clever bit (Granola&#x27;s timestamps) is deterministic context doing work people credit to the model. You sliced it. Now the half nobody does: how would you *prove* the LLM part actually works? Not a benchmark — your own test cases. Paste this into your agent:
+<pre>
+For the product I just sliced, write 3 concrete eval cases for its main LLM step:
+each with an input, and what a GOOD output must include vs. a FAIL. Then run all 3
+against a cheap/old model and a strong model, and show me a pass/fail table.
+</pre>
+<br>Watch which cases the cheap model fails. That gap — not a leaderboard — is what tells you which model you actually need.
+</div>
+<div class='turn stu'><span class='who'>Student</span> ran it on Fin&#x27;s &quot;answer phrasing + intent&quot; step. here&#x27;s the table it gave me —
+<pre>
+Case                                  | cheap model | strong model
+--------------------------------------|-------------|-------------
+1. simple &quot;how do I reset password&quot;   |   PASS      |   PASS
+2. multi-intent (&quot;billing AND a bug&quot;) |   FAIL      |   PASS
+3. out-of-scope (&quot;can you call me?&quot;)  |   FAIL      |   PASS
+   → must say it can&#x27;t, not hallucinate
+</pre>
+<br>so the cheap model is fine for the easy FAQ stuff but it merges the two intents in #2 and on #3 it INVENTED a phone callback feature we don&#x27;t have. that&#x27;s the exact failure that&#x27;d burn a customer.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> And there&#x27;s your real decision, made on your own cases instead of a leaderboard: the cheap model ships fine for single-intent FAQ, but the moment you hit multi-intent or out-of-scope it either drops a request or hallucinates a feature — case 3 is a trust-killer. That gap is what tells you where you *must* pay for the strong model, and where you can route cheap. That&#x27;s an eval: repeatable tests on your own cases and your own quality bar. &quot;Evals, not benchmarks.&quot; It&#x27;s how every serious AI product decides what&#x27;s good enough to ship.
+<br>You just used every primitive from this course as a *diagnostic lens*: model choice, atomic tools, context engineering, RAG, MCP, system prompts. And you hit the real strategy question — if everyone calls the same Claude/GPT API, what&#x27;s the innovation? The model is becoming a commodity. Your moat is everything around it: the data you can reach, the skills you&#x27;ve built, the UX, the reliability you engineered, and how deeply you know your industry. &quot;Your moat is not the model. Your moat is everything you build around it.&quot; The way you *prove* any of it works isn&#x27;t a leaderboard benchmark — it&#x27;s evals: your own repeatable tests on your own cases. Slice, build, then prove with evals.
+<br><b>What next?</b>
+<ul>
+<li><b>A)</b> Lesson 19 — OpenClaw hands-on (the ultimate slicing capstone)</li>
+<li><b>B)</b> Run <code>slicing.md</code> on three more products back to back</li>
+<li><b>C)</b> Slice your OWN product and list its real moat from the shortlist below</li>
+</ul>
+<br><b>Share prompt:</b> &quot;Bring back: the one AI product you sliced, and the single part you were surprised they DIDN&#x27;T hand to an LLM.&quot;
+</div>
+<div class='turn stu'><span class='who'>Student</span> definitely C — i want to slice our own support product and figure out the moat. gut says it&#x27;s not the model, it&#x27;s that we have five years of resolved tickets nobody else can train retrieval on. and the surprise-DIDN&#x27;T-hand-to-an-LLM for me was Fin&#x27;s ticket routing — i assumed that was AI, it&#x27;s rules.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the moat instinct landing exactly where the lesson points — five years of resolved tickets is *data + learning effects*, the kind of edge a competitor can&#x27;t clone by calling the same API. Let&#x27;s slice your own product next and name the moat from the shortlist: clever input/output context, distribution, data &amp; learning effects, network effects, opinionated product, 10x experience, system of record, brand trust. Paste me your product&#x27;s name and the one LLM step you&#x27;re least sure about, and we&#x27;ll run the same slice — then a tiny eval on that step.
+</div>
+<hr>
+<p>*Director&#x27;s notes in the source lesson (Steps 1, 2, 3, 4) were observed silently: the instructor paused for the student&#x27;s reaction after each beat and never spoke the notes or the word &quot;stop.&quot; Tool-neutral language (&quot;your agent&quot;) used throughout per the lesson&#x27;s Cursor-majority guidance.*</p></div></details><details class='lesson'><summary><span class='lnum'>19</span> Lesson 19: OpenClaw Hands-On → Agent Harness in Practice</summary><div class='body'><h4>Self-Play Transcript — Lesson 19: OpenClaw Hands-On → Agent Harness in Practice</h4>
+<p><span class='bq'><b>What this is:</b> A full simulated run of <code>lessons/19-openclaw-hands-on.md</code>. &quot;Claude&quot; plays the instructor exactly as scripted; &quot;Student&quot; is a synthetic learner (here: a Cursor user, PM, has seen OpenClaw all over their feed). The 🎬 director&#x27;s notes are honored as <b>SILENT</b> — the instructor pauses where they say to, but never voices them or the word &quot;stop.&quot; One step per message, short messages. The ⚠️ safety rule is honored: the codebase is toured, never run unsandboxed.</span></p>
+<hr>
+<div class='turn ins'><span class='who'>Claude</span> Watch this. Everyone&#x27;s feed is full of OpenClaw — an AI that lives on a server and texts you real work while you sleep. I&#x27;m going to open its actual brain and show you there&#x27;s nothing new inside.
+<br>*[searches the <code>openclaw/openclaw</code> repo for the current system-prompt file]* Found it — let me read it out loud as I scroll. Here&#x27;s the <b>identity</b> (&quot;You are an autonomous assistant operating on a server...&quot;). Here are its <b>tools</b> (shell, file read/write, a messaging send). Here are the <b>rules for when to act</b> (check the heartbeat, act if there&#x27;s pending work, otherwise wait). And here&#x27;s the <b>memory instruction</b> (read and update your notes files each cycle).
+<br>Notice anything? Identity + tools + rules + memory. That&#x27;s the exact harness skeleton from Lesson 9. The viral magic is the *same* coding agent — just on a server, auto-accepting its own tool calls, reading a HEARTBEAT.md on a timer, with a messaging bridge bolted on.
+</div>
+<div class='turn stu'><span class='who'>Student</span> ok hold on. that&#x27;s it? i genuinely thought OpenClaw was some new kind of always-on AI. you&#x27;re telling me the system prompt looks like the same identity/tools/rules/memory thing we built back in lesson 9?
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Identical skeleton — you&#x27;ve read this same shape before, just without the hype wrapper. Autonomy isn&#x27;t a smarter model — it&#x27;s two knobs (permissions + cadence) plus a messaging bridge.
+<pre>
+OpenClaw = Claude Code
+           + loosened PERMISSIONS  (auto-accepts its own tool calls)
+           + always-on CADENCE     (HEARTBEAT.md fires every ~30 min)
+           + a messaging bridge    (WhatsApp / Slack)
+
+Same model. Same tools. Same loop. New config.
+</pre>
+<br>Remember the WhatsApp picnic chat from Lesson 4: tools and the LLM keep talking without the user. The heartbeat is just the user&#x27;s seat filled by a clock.
+</div>
+<div class='turn stu'><span class='who'>Student</span> the &quot;user&#x27;s seat filled by a clock&quot; — that&#x27;s the part that clicks. normally i hit enter to continue the loop. the heartbeat just hits enter for me every 30 min. nothing magic, the loop was always there.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Exactly — the heartbeat is an automated enter key, and the loop you already understand does the rest. Now you think like the PM. If tokens were free and your Personal OS ran a markdown file every 30 minutes while you were away — what would you have it DO?
+<br>Pick one real task and let&#x27;s sketch the HEARTBEAT.md together — the instructions, the files it reads, what it&#x27;s allowed to touch. (e.g. triage overnight email into Tasks/, draft your standup, watch a competitor&#x27;s pricing page.) <b>Stretch:</b> ask me how the heartbeat, memory, and WhatsApp bridge actually wire together. <b>Super-stretch:</b> map which ONE permission you&#x27;d have to loosen to allow your task, and what could go wrong if it misfired.
+</div>
+<div class='turn stu'><span class='who'>Student</span> ok real one: every morning before i&#x27;m up, i want it to check our competitor&#x27;s pricing/changelog pages and our own support inbox, and if anything changed materially, drop a 3-bullet summary in Tasks/morning-brief.md and text me only if something&#x27;s urgent. let&#x27;s sketch the heartbeat.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Great task — let&#x27;s draft it. Here&#x27;s a HEARTBEAT.md skeleton for that:
+<pre>
+# HEARTBEAT.md  (runs ~every 30 min, 5am–8am window)
+
+## On each beat:
+1. READ:  watchlist.md  (competitor pricing URL, changelog URL, support inbox)
+2. FETCH: each URL; diff against last-seen snapshot in memory/last-seen.md
+3. IF material change:
+     - append 3 bullets to Tasks/morning-brief.md (what changed, source, so-what)
+     - update memory/last-seen.md
+4. IF urgency == high (price cut, outage, SLA breach):
+     - send ONE WhatsApp message. Otherwise stay silent.
+5. WRITE: memory/last-seen.md so the next beat doesn&#x27;t repeat itself.
+
+## Allowed to touch: Tasks/, memory/, watchlist.md  (read-only on the web fetch)
+## Never: send more than one message per beat; never act outside the watchlist
+</pre>
+<br>Notice the discipline built in: it reads files, writes files, and only messages you on a real threshold — that&#x27;s the loop plus your guardrails. For the super-stretch: the one permission you&#x27;d have to loosen is auto-accepting the *web-fetch tool* so it doesn&#x27;t pause for approval every beat. The risk if it misfired — prompt injection from a competitor&#x27;s page could try to make it act outside the watchlist, which is exactly why &quot;Never act outside the watchlist&quot; is a written rule and it has no write access to anything but Tasks/ and memory/.
+<br>One important guardrail, though: we&#x27;re sketching this on paper, not running it. Running an agent with loosened permissions and a messaging bridge on your real machine is genuinely risky — you&#x27;d do this in a sandbox or a managed safe-setup provider, never pointed at sensitive data unsandboxed.
+</div>
+<div class='turn stu'><span class='who'>Student</span> yeah that makes sense — and i like that the only thing i&#x27;m loosening is web-fetch, and it physically can&#x27;t write outside two folders. that feels controllable in a way &quot;autonomous AI&quot; did not 20 minutes ago.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the whole shift right there — &quot;autonomous AI&quot; stopped being a black box and became a config you can reason about and bound. Most of the magic of every OpenClaw capability decomposes into things you already know: a system prompt, tools, the agentic loop, memory-as-files, and harness-level autonomy settings. The whole game of AI product sense is holding BOTH at once — feeling the magic AND seeing it&#x27;s just good architecture. That&#x27;s how you spot where the next wave goes instead of just following it.
+<br><b>What next?</b>
+<ul>
+<li><b>A)</b> Lesson 20 — Make It Yours &amp; Keep Compounding (the finale)</li>
+<li><b>B)</b> Go deeper: explore the repo and ask how heartbeats, memory, and the bridge connect</li>
+<li><b>C)</b> Apply it: draft the full HEARTBEAT.md for your own always-on Personal OS</li>
+</ul>
+<br><b>Share prompt:</b> &quot;Bring back: what one task would you trust an always-on agent to do every 30 minutes — and what permission would you have to loosen to allow it?&quot;
+</div>
+<div class='turn stu'><span class='who'>Student</span> let&#x27;s do A, the finale — but i&#x27;m definitely coming back to flesh out this morning-brief heartbeat for real (in a sandbox, noted). my answer for the share: the competitor + inbox morning brief, and the permission is auto-accept on web-fetch.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Perfect answer — and you named the exact tradeoff the share prompt is fishing for: the task you&#x27;d trust *and* the precise permission cost to enable it. Let&#x27;s head into Lesson 20, the finale — it&#x27;s where the whole course pays off: you&#x27;ll train the agent on your own writing so it sounds like you, and set up the habit that makes all of this compound from here. Ready when you are.
+</div>
+<hr>
+<p>*Director&#x27;s notes in the source lesson (Steps 1, 2, 3) were observed silently: the instructor paused for the student&#x27;s reaction after each beat and never spoke the notes or the word &quot;stop.&quot; The ⚠️ SAFETY rule was honored — the codebase/system prompt was toured, the HEARTBEAT.md was sketched on paper, and the student was never directed to run OpenClaw unsandboxed on a real machine.*</p></div></details><details class='lesson'><summary><span class='lnum'>20</span> Lesson 20: Make It Yours &amp; Keep Compounding → Voice + Compound Returns</summary><div class='body'><h4>Self-Play Transcript — Lesson 20: Make It Yours &amp; Keep Compounding → Voice + Compound Returns</h4>
+<p><span class='bq'><b>What this is:</b> A full simulated run of <code>lessons/20-make-it-yours-compounding.md</code> — the course finale. &quot;Claude&quot; plays the instructor exactly as scripted; &quot;Student&quot; is a synthetic learner (here: a Cursor user, PM, has a GOALS.md from earlier lessons). The 🎬 director&#x27;s notes are honored as <b>SILENT</b> — the instructor pauses where they say to, but never voices them or the word &quot;stop.&quot; One step per message, short messages, warm and motivating close. The student trains the agent on their own writing; the instructor guides but doesn&#x27;t do it for them.</span></p>
+<hr>
+<div class='turn ins'><span class='who'>Claude</span> Watch this. Out of the box, the agent writes in &quot;AI voice&quot; — polished, formal, generic. I&#x27;ll show you how three real samples fix that.
+<br>Here&#x27;s a generic sample to start: *&quot;I am writing to inform you that the project timeline will require an adjustment. We remain committed to delivering a high-quality outcome and appreciate your continued patience.&quot;* Read the fingerprint with me: long sentences, no contractions, hedging openers (&quot;I am writing to inform you&quot;), zero personality. That&#x27;s the default. Now watch what changes when we point it at a real person&#x27;s samples instead.
+<br>That&#x27;s the whole mechanism — voice samples are just context files that shape the output. Same context-engineering primitive from Lesson 13, pointed at a person. Now let&#x27;s point it at YOU.
+</div>
+<div class='turn stu'><span class='who'>Student</span> ok yeah that generic sample is exactly the &quot;ChatGPT email&quot; smell i can spot from a mile away. and you&#x27;re saying the fix isn&#x27;t some setting, it&#x27;s literally just feeding it stuff i wrote?
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Exactly — no setting, no fine-tuning, just examples of your real writing as context. Voice is context. And the real lesson of this whole course is what that context does over time.
+<pre>
+Today (8 hrs) ─▶ 1 week ─▶ 3 weeks ─▶ 2 months
+   basic OS     small tweaks  real workflows  feels like
+                you needed    you live in     a teammate
+
+The key word in &quot;Personal OS&quot; is PERSONAL. You keep listening
+to your own needs and making small changes. Each new model/tool
+= an incremental upgrade for you, not a new thing to chase.
+</pre>
+</div>
+<div class='turn stu'><span class='who'>Student</span> that timeline reframes the whole course honestly. i kept thinking &quot;8 hours and i have a finished thing.&quot; but it&#x27;s a seed that grows if i keep tending it.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the reframe exactly — a seed you tend, not a thing you finish. Now you make it yours. Drop in 2-3 real things you&#x27;ve actually written — emails, Slack messages, a PRD intro, a LinkedIn post. Real, sent, unedited. (Can&#x27;t share work writing? Use a public LinkedIn post, a personal blog snippet, or a few lines you write fresh right now — even three sentences works.)
+<br>Create the folder, add your samples, extract your voice, make it reusable, and test it:
+<pre>
+Create a folder called Knowledge/voice-samples
+</pre>
+<br>(copy 2-3 real writing samples into <code>.md</code> files inside it, then:)
+<pre>
+Read Knowledge/voice-samples/ and describe my writing style in 5 specific bullet
+points — sentence length, tone, punctuation habits, words I lean on, how I open
+and close.
+</pre>
+<pre>
+Turn this writing guide into a skill AND a subagent (with examples) for when I draft
+emails and posts. Explain when I&#x27;d use each — and should I add anything to AGENTS.md?
+</pre>
+<pre>
+Draft an email to my manager asking to push a deadline back one week. Use my voice.
+</pre>
+<br>Then compare it to how you&#x27;d actually write it. Where&#x27;s it off? Tell the agent — that feedback loop is how it gets more &quot;you&quot; over time. <b>Stretch:</b> have your Personal OS summarize your course takeaways in YOUR voice, then ask, based on these and my goals (you&#x27;ve got a GOALS.md — point it there), what to prioritize next quarter at work. <b>Super-stretch:</b> refine the voice guide twice with feedback and watch the third draft land closer.
+</div>
+<div class='turn stu'><span class='who'>Student</span> did it. dropped in two Slack messages and a LinkedIn post. the 5-bullet style read-back was eerily accurate —
+<pre>
+- Short sentences, often fragments for emphasis
+- Lowercase starts in casual channels, lots of em-dashes
+- Opens cold, no &quot;I hope you&#x27;re well&quot; — gets to the point
+- Leans on words: &quot;honestly,&quot; &quot;ship,&quot; &quot;tradeoff,&quot; &quot;let&#x27;s&quot;
+- Closes with a question or a quick call to action, never &quot;Best regards&quot;
+</pre>
+<br>then the manager email it drafted:
+<br><span class='bq'>hey — quick one. i want to push the analytics launch a week. honestly we found a data bug and i&#x27;d rather ship it right than rush friday. new target&#x27;s the 24th — any objection?</span>
+<br>that&#x27;s... weirdly me. like 90% me. i&#x27;d maybe cut &quot;honestly&quot; since i overuse it, but i&#x27;d actually send that.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> Ninety percent you on the first try — and notice the 10% that&#x27;s off (&quot;honestly&quot;) is exactly the feedback that closes the gap. Tell the agent &quot;drop &#x27;honestly,&#x27; I overuse it&quot; and add it to the voice guide; the next draft inherits it. You just made the agent sound like you with nothing but in-context examples — no fine-tuning, same primitive as Lesson 16&#x27;s ICL lesson — and the feedback loop (&quot;that&#x27;s not quite me, here&#x27;s why&quot;) makes it more you every week.
+<br>But here&#x27;s the real lesson: the 8-hour build was never the point. The compounding habit is. When new tech drops, your Step 1 will be to simulate it inside your Personal OS — so you evaluate anything new in minutes instead of chasing it. You came in with people sense; you leave with tech sense too. That combination, in one brain, is where the best product magic happens.
+<br><b>What next?</b>
+<ul>
+<li><b>A)</b> Revisit any lesson — say a number and we&#x27;ll go deeper</li>
+<li><b>B)</b> Plan your next two weeks of small Personal OS upgrades</li>
+<li><b>C)</b> Slice open an AI product you&#x27;re curious about and design how you&#x27;d build it</li>
+</ul>
+<br><b>Share prompt:</b> &quot;Bring back: what&#x27;s the ONE small upgrade you&#x27;ll make to your Personal OS this week? Post it — and check back in a month to see how far it compounded.&quot;
+</div>
+<div class='turn stu'><span class='who'>Student</span> B, let&#x27;s plan the next two weeks — i want to actually keep this alive instead of letting it go stale. and my share answer: this week i&#x27;m adding the &quot;no &#x27;honestly&#x27;&quot; rule to the voice guide and wiring my morning-brief heartbeat from lesson 19 into a sandbox. small but it&#x27;s mine.
+</div>
+<div class='turn ins'><span class='who'>Claude</span> That&#x27;s the perfect note to end on — two concrete upgrades, both yours, both small enough that you&#x27;ll actually do them. That&#x27;s compounding in motion: a voice rule today, a heartbeat next week, and in two months it feels like a teammate. Let&#x27;s sketch your two-week plan — I&#x27;ll pull from your GOALS.md so each upgrade ladders up to something you already said matters. You came in with product instincts; you&#x27;re leaving with a system that gets sharper every week. Proud of the work you put in here — paste me your GOALS.md and let&#x27;s map the next two weeks.
+</div>
+<hr>
+<p>*Director&#x27;s notes in the source lesson (Steps 1, 2, 3) were observed silently: the instructor paused for the student&#x27;s reaction after each beat and never spoke the notes or the word &quot;stop.&quot; The student drove the hands-on training on their own writing — the instructor guided and reacted but did not write the voice samples for them — and the close was warm and forward-looking, leaving the student with a compounding system rather than a finished artifact.*</p></div></details>
+<div class="foot">Generated by self-play QA. Each lesson ends with a "where it snagged" note.</div>
+</div></body></html>
